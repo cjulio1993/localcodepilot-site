@@ -290,14 +290,14 @@
     "PRÓXIMAMENTE"
   ],
   [
-    "Versão 0.4.0-alpha.10 · Windows x64 e macOS universal experimental. Os arquivos não têm assinatura digital: antes de abrir, compare o SHA-256 do arquivo baixado com o publicado em SHA256SUMS.txt. Só se forem iguais, abra o arquivo; se o Windows avisar, clique em Mais informações e depois em Executar assim mesmo.",
-    "Version 0.4.0-alpha.10 · Windows x64 and experimental universal macOS. The files are not digitally signed: before opening, compare the SHA-256 of the downloaded file with the one published in SHA256SUMS.txt. Only if they match, open the file; if Windows warns you, click More info and then Run anyway.",
-    "Versión 0.4.0-alpha.10 · Windows x64 y macOS universal experimental. Los archivos no tienen firma digital: antes de abrirlos, compara el SHA-256 del archivo descargado con el publicado en SHA256SUMS.txt. Solo si coinciden, abre el archivo; si Windows te avisa, haz clic en Más información y luego en Ejecutar de todas formas."
+    "Versão 1.0.0-alpha.1 · Windows x64 e macOS universal experimental. Os arquivos não têm assinatura digital: antes de abrir, compare o SHA-256 do arquivo baixado com o publicado em SHA256SUMS.txt. Só se forem iguais, abra o arquivo; se o Windows avisar, clique em Mais informações e depois em Executar assim mesmo.",
+    "Version 1.0.0-alpha.1 · Windows x64 and experimental universal macOS. The files are not digitally signed: before opening, compare the SHA-256 of the downloaded file with the one published in SHA256SUMS.txt. Only if they match, open the file; if Windows warns you, click More info and then Run anyway.",
+    "Versión 1.0.0-alpha.1 · Windows x64 y macOS universal experimental. Los archivos no tienen firma digital: antes de abrirlos, compara el SHA-256 del archivo descargado con el publicado en SHA256SUMS.txt. Solo si coinciden, abre el archivo; si Windows te avisa, haz clic en Más información y luego en Ejecutar de todas formas."
   ],
   [
-    "Já usa a Alpha 8 ou a Alpha 9? Use Atualizar agora no app. Se a Alpha 9 foi instalada pelo instalador, a atualização troca só o executável e a lista de programas do Windows continua mostrando a Alpha 9: rode o instalador da Alpha 10 uma vez para corrigir a lista.",
-    "Already using Alpha 8 or Alpha 9? Use Update now in the app. If Alpha 9 was installed with the installer, the update replaces only the executable and the Windows program list keeps showing Alpha 9: run the Alpha 10 installer once to fix the list.",
-    "¿Ya usas la Alpha 8 o la Alpha 9? Usa Actualizar ahora en la app. Si la Alpha 9 se instaló con el instalador, la actualización reemplaza solo el ejecutable y la lista de programas de Windows sigue mostrando la Alpha 9: ejecuta el instalador de la Alpha 10 una vez para corregir la lista."
+    "Já usa a Alpha 10? Use Atualizar agora no app.",
+    "Already using Alpha 10? Use Update now in the app.",
+    "¿Ya usas la Alpha 10? Usa Actualizar ahora en la app."
   ],
   [
     "Baixar DMG experimental · Intel e Apple Silicon",
@@ -500,24 +500,24 @@
     "Demostración interactiva"
   ],
   [
-    "Novidade · Alpha 10",
-    "New · Alpha 10",
-    "Novedad · Alpha 10"
+    "Novidade · 1.0.0-alpha.1",
+    "New · 1.0.0-alpha.1",
+    "Novedad · 1.0.0-alpha.1"
   ],
   [
-    "No Windows, Iniciar pode preparar o banco de dados do projeto.",
-    "On Windows, Start can prepare the project's database.",
-    "En Windows, Iniciar puede preparar la base de datos del proyecto."
+    "Seus projetos no centro: uma lista com o estado de cada um e uma página por projeto.",
+    "Your projects at the center: one list with the state of each and a page per project.",
+    "Tus proyectos en el centro: una lista con el estado de cada uno y una página por proyecto."
   ],
   [
-    "A Alpha 10 é a última versão alpha planejada do LocalCodePilot.",
-    "Alpha 10 is the last planned alpha version of LocalCodePilot.",
-    "La Alpha 10 es la última versión alpha planificada de LocalCodePilot."
+    "É a primeira versão do caminho para a 1.0.",
+    "It is the first version on the road to 1.0.",
+    "Es la primera versión del camino hacia la 1.0."
   ],
   [
-    "O app testa o login com o banco, o usuário e a senha do próprio projeto. No Windows, Iniciar prepara PostgreSQL, MySQL e MariaDB depois da sua confirmação, com pacotes fixados e conferidos por SHA-256; o servidor escuta só neste computador e a senha de administração fica no Gerenciador de Credenciais do Windows. Quando o banco impede o início, o cartão oferece Usar outra porta, Corrigir conexão ou Criar banco novo, sempre com confirmação. No macOS e no Linux, o app testa a conexão com o banco, mas não prepara o servidor.",
-    "The app tests the login with the project's own database, user and password. On Windows, Start prepares PostgreSQL, MySQL and MariaDB after you confirm, using pinned packages checked with SHA-256; the server listens only on this computer and the admin password is kept in Windows Credential Manager. When the database blocks the start, the card offers Use another port, Fix connection or Create new database, always with confirmation. On macOS and Linux, the app tests the database connection but does not prepare the server.",
-    "La app prueba el inicio de sesión con la base de datos, el usuario y la contraseña del propio proyecto. En Windows, Iniciar prepara PostgreSQL, MySQL y MariaDB después de tu confirmación, con paquetes fijados y verificados por SHA-256; el servidor escucha solo en este equipo y la contraseña de administración queda en el Administrador de credenciales de Windows. Cuando la base de datos impide el inicio, la tarjeta ofrece Usar otro puerto, Corregir conexión o Crear base de datos nueva, siempre con confirmación. En macOS y Linux, la app prueba la conexión con la base de datos, pero no prepara el servidor."
+    "Projetos é a tela inicial: cada linha mostra o estado (Rodando, Parado, Iniciando ou Com problema, sempre com o motivo), o endereço e a ação do momento. A página do projeto reúne Resumo, O que roda, Banco de dados, Logs e Detalhes técnicos. A barra lateral ficou com Projetos, Ambiente, Ajuda e Configurações, e a busca encontra projeto, serviço, porta ou container. Iniciar também liga o Docker ou o Podman parado e roda as migrations pendentes do Laravel, sempre com confirmação.",
+    "Projects is the home screen: each row shows the state (Running, Stopped, Starting or Has a problem, always with the reason), the address and the action for that moment. The project page brings together Summary, What runs, Database, Logs and Technical details. The sidebar now has Projects, Environment, Help and Settings, and search finds a project, service, port or container. Start also turns on a stopped Docker or Podman and runs pending Laravel migrations, always with confirmation.",
+    "Proyectos es la pantalla inicial: cada fila muestra el estado (En ejecución, Detenido, Iniciando o Con problema, siempre con el motivo), la dirección y la acción del momento. La página del proyecto reúne Resumen, Qué se ejecuta, Base de datos, Registros y Detalles técnicos. La barra lateral ahora tiene Proyectos, Entorno, Ayuda y Configuración, y la búsqueda encuentra proyecto, servicio, puerto o contenedor. Iniciar también enciende Docker o Podman detenidos y ejecuta las migraciones pendientes de Laravel, siempre con confirmación."
   ],
   [
     "Ler as notas da versão",
@@ -640,9 +640,9 @@
     "Simulación en el navegador: no se ejecuta ningún comando real."
   ],
   [
-    "Sim. A Alpha 10 executa operações de Compose com Docker ou Podman depois de mostrar o comando e pedir confirmação, e protege um projeto de mexer nos containers de outro. O motor precisa estar instalado e em execução.",
-    "Yes. Alpha 10 runs Compose operations with Docker or Podman after showing the command and asking for confirmation, and keeps one project from touching another project's containers. The engine must be installed and running.",
-    "Sí. La Alpha 10 ejecuta operaciones de Compose con Docker o Podman después de mostrar el comando y pedir confirmación, y evita que un proyecto toque los contenedores de otro. El motor debe estar instalado y en ejecución."
+    "Sim. O LocalCodePilot executa operações de Compose com Docker ou Podman depois de mostrar o comando e pedir confirmação, e protege um projeto de mexer nos containers de outro. O motor precisa estar instalado; se estiver parado, o app oferece ligá-lo, com confirmação.",
+    "Yes. LocalCodePilot runs Compose operations with Docker or Podman after showing the command and asking for confirmation, and keeps one project from touching another project's containers. The engine must be installed; if it is stopped, the app offers to turn it on, with confirmation.",
+    "Sí. LocalCodePilot ejecuta operaciones de Compose con Docker o Podman después de mostrar el comando y pedir confirmación, y evita que un proyecto toque los contenedores de otro. El motor debe estar instalado; si está detenido, la app ofrece encenderlo, con confirmación."
   ],
   [
     "O LocalCodePilot prepara o banco de dados do projeto?",
@@ -773,5 +773,15 @@
     "A demonstração acima é uma simulação. Aqui estão telas reais da Alpha 9, com projetos de exemplo: do projeto parado ao site respondendo.",
     "The demo above is a simulation. Here are real Alpha 9 screens with sample projects: from a stopped project to a responding site.",
     "La demostración de arriba es una simulación. Aquí están pantallas reales de la Alpha 9, con proyectos de ejemplo: del proyecto detenido al sitio respondiendo."
+  ],
+  [
+    "O que mudou na 1.0.0-alpha.1",
+    "What changed in 1.0.0-alpha.1",
+    "Qué cambió en la 1.0.0-alpha.1"
+  ],
+  [
+    "A nova lista de projetos, a página de cada projeto e o que o Iniciar passou a fazer sozinho.",
+    "The new project list, the page for each project and what Start now does on its own.",
+    "La nueva lista de proyectos, la página de cada proyecto y lo que Iniciar ahora hace solo."
   ]
 ]

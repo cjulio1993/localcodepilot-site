@@ -38,54 +38,27 @@ editing the website does not publish messages or create external backlinks.
 
 ## Current release
 
-The download links point to `0.4.0-alpha.10`. The main Windows button downloads the
-installer (`LocalCodePilotSetup-0.4.0-alpha.10-windows-x64.exe`; up to alpha 8 it was
+The download links point to `1.0.0-alpha.1`. The main Windows button downloads the
+installer (`LocalCodePilotSetup-1.0.0-alpha.1-windows-x64.exe`; up to alpha 8 it was
 named `LocalCodePilot-<version>-windows-x64-setup.exe`); the portable ZIP and
 `SHA256SUMS.txt` are linked under the download cards. The files are not digitally
 signed in this release, so the download section asks visitors to compare the SHA-256
 with `SHA256SUMS.txt` before opening, then explains Windows' "More info > Run anyway"
-step. It also tells Alpha 8 and Alpha 9 users to use "Atualizar agora", and that an
-Alpha 9 installed with the installer needs the Alpha 10 installer run once to fix the
-Windows program list.
+step. It also tells Alpha 10 users to use "Atualizar agora".
 
-This release's message is "On Windows, Iniciar can prepare the project's database":
-the app tests the login with the project's credentials, prepares PostgreSQL, MySQL and
-MariaDB on Windows, and offers guided fixes with confirmation. On macOS and Linux it
-only tests the connection. SQL Server by container is described as tested on Linux
-with Docker, not end to end on Windows. The news section states that Alpha 10 is the
-last planned alpha. The real screenshots section still shows Alpha 9 captures and is
-labelled as such.
+This release's message is "your projects at the center": Projects is the home screen
+(rows with state, reason, address and the current action), each project has its own
+page, the sidebar has Projetos, Ambiente, Ajuda and Configurações, and only the four
+states are used. Iniciar can turn on a stopped Docker or Podman and run pending Laravel
+migrations, always with confirmation. The blog post `blog/localcodepilot-1-0-alpha-1/`
+(PT and EN) describes only what is in the published release. The real screenshots
+section still shows Alpha 9 captures and is labelled as such.
 
-Container commands are shown before confirmation. Docker or Podman must already be
-installed and running; the app does not install or start a container engine.
-
-## Analytics
-
-`analytics.js` uses the GA4 measurement ID for this site (`G-G4VCYYMVYL`). The
-Google tag is loaded only if a visitor accepts the privacy prompt. Declining does
-not load the tag; the footer's Privacy button lets visitors change their choice.
-The choice is saved locally in the browser. The analytics dashboard is accessible
-through the owner's Google Analytics account, not a public page on this site.
-
-Enable Enhanced measurement > Outbound clicks in the GA4 web data stream to
-measure visits that click through to GitHub. A click on a release link is not a
-confirmed download. When the alpha's binaries are published as GitHub Release
-assets, GitHub exposes each asset's `download_count` separately.
-
-To verify the integration, accept analytics and check GA4 Realtime; repeat after
-declining and confirm no request to `googletagmanager.com` or
-`google-analytics.com` is sent on a fresh visit. Browser privacy tools may block
-the tag even if accepted.
-Public language links use clean directory URLs. `navigation.js` also removes
-`index.html` from HTTP(S) addresses without reloading, preserving queries and anchors.
-You can open `index.html` directly: with JavaScript enabled, language links are
-adapted to explicit HTML files only for `file://` previews.
-
-Security: see `SECURITY.md` for protections and hosting limitations.
-
+Container commands are shown before confirmation. Docker or Podman must be installed;
+when the engine is stopped, the app offers to turn it on, with confirmation.
 ## Platform downloads
 
-Windows cards link to the official 0.4.0-alpha.10 installer; the portable ZIP is a secondary link. The standalone
+Windows cards link to the official 1.0.0-alpha.1 installer; the portable ZIP is a secondary link. The standalone
 EXE is an update asset, not advertised as an installer. The macOS card links to
 the experimental universal DMG for Intel and Apple Silicon. Linux remains
 informational. Platform icons are local SVG assets shared across all languages.

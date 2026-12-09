@@ -28,7 +28,6 @@
   <link rel="stylesheet" href="../experience.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LocalCodePilot","url":"https://localcodepilot.com.br/","applicationCategory":"DeveloperApplication","operatingSystem":"Windows 10, Windows 11, macOS (experimental)","softwareVersion":"1.0.0-alpha.2","downloadUrl":"https://github.com/cjulio1993/LocalCodePilot/releases/tag/v1.0.0-alpha.2","description":"Aplicativo open source para organizar projetos, processos, portas e logs no ambiente local.","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}}</script>
   <script src="../navigation.js" defer></script>
-  <script src="../demo.js" defer></script>
   <script src="../analytics.js" defer></script>
 </head>
 <body>
@@ -59,75 +58,16 @@
         <p class="hero-note"><span aria-hidden="true">●</span> Código abierto · Alpha pública · Tu flujo sigue siendo local</p>
       </div>
       <div class="product-stage">
-        <p class="stage-caption"><span class="pulse" aria-hidden="true"></span>Demostración interactiva</p>
-        <div class="app-window" id="app-demo" role="group" aria-label="Demostración interactiva de LocalCodePilot">
-          <div class="app-titlebar" aria-hidden="true"><span class="app-title"><img src="../icon.svg" alt="" width="14" height="14">LocalCodePilot</span><span class="app-winctl"><i>&#8211;</i><i>&#9633;</i><i>&#215;</i></span></div>
-          <div class="app-body">
-            <div class="app-sidebar" aria-hidden="true">
-              <div class="app-brand"><img src="../icon.svg" alt="" width="24" height="24"><span>LocalCodePilot</span></div>
-              <p class="app-group">Trabajo</p>
-              <span class="app-nav is-active"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4zM4 10h16M10 10v9"/></svg><span>Resumen</span></span>
-              <span class="app-nav"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h6l2 2h10v10H3z"/></svg><span>Proyectos</span><b>3</b></span>
-              <span class="app-nav"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 4 4-4 4M12 16h7"/></svg><span>Procesos</span></span>
-              <span class="app-nav"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg><span>Contenedores</span></span>
-              <p class="app-group">Aplicación</p>
-              <span class="app-nav"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/></svg><span>Ayuda</span></span>
-              <span class="app-nav"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg><span>Configuración</span></span>
-            </div>
-            <div class="app-main">
-              <div class="app-topbar"><span>Resumen</span><span class="app-search" aria-hidden="true">Buscar proyecto...</span></div>
-              <div class="app-content">
-                <p class="app-h1">Resumen</p>
-                <p class="app-sub">Qué está en ejecución, qué necesita atención y qué está detenido.</p>
-                <div class="app-stats"><span class="app-stat"><b class="is-ok" data-stat="running">1</b><span>En ejecución</span></span><span class="app-stat"><b class="is-warn" data-stat="problem">1</b><span>Con problema</span></span><span class="app-stat"><b data-stat="stopped">1</b><span>Detenidos</span></span></div>
-                <div class="app-list" id="app-list">
-                  <p class="app-section">En ejecución <span>(1)</span></p>
-                  <article class="app-card"><div class="app-card-head"><strong>backend-api</strong><span class="app-tag tag-red">Laravel</span><span class="app-state is-ok"><i></i><span>En ejecución</span></span><span class="app-note is-ok">Sitio respondiendo</span><code>localhost:8000</code></div><div class="app-actions"><button class="app-btn is-primary" type="button" data-id="backend" data-action="open">Abrir sitio</button><button class="app-btn" type="button" data-id="backend" data-action="logs">Ver logs</button><button class="app-btn is-danger" type="button" data-id="backend" data-action="stop">Detener</button></div></article>
-                  <p class="app-section">Con problema <span>(1)</span></p>
-                  <article class="app-card"><div class="app-card-head"><strong>dashboard</strong><span class="app-tag tag-blue">React</span><span class="app-state is-warn"><i></i><span>Con problema</span></span><span class="app-note">Instala las dependencias de: Node.js</span></div><div class="app-actions"><button class="app-btn is-primary" type="button" data-id="dashboard" data-action="install">Instalar dependencias</button></div></article>
-                  <p class="app-section">Detenidos <span>(1)</span></p>
-                  <article class="app-card"><div class="app-card-head"><strong>frontend-app</strong><span class="app-tag tag-yellow">Node.js</span><span class="app-state"><i></i><span>Detenido</span></span></div><div class="app-actions"><button class="app-btn is-primary" type="button" data-id="frontend" data-action="start">Iniciar</button></div></article>
-                </div>
-              </div>
-              <div class="app-logs" id="app-logs" hidden></div>
-              <p class="app-toast" id="app-toast" role="status" hidden></p>
-            </div>
-          </div>
-          <div class="app-dialog-layer" id="app-dialog" hidden></div>
-        </div>
-        <p class="stage-note">Simulación en el navegador: no se ejecuta ningún comando real.</p>
+        <p class="stage-caption"><span class="pulse" aria-hidden="true"></span>Captura real · 1.0.0-alpha.2</p>
+        <figure class="shot-frame shot-hero"><picture><source media="(max-width: 640px)" srcset="../demo/projetos-m.jpg" width="524" height="342"><img src="../demo/projetos.jpg" width="1280" height="800" fetchpriority="high" decoding="async" alt="Pantalla Projetos (Proyectos) de LocalCodePilot con cinco proyectos de ejemplo: loja-exemplo Rodando (En ejecución), con el sitio respondiendo en localhost:4321; tres proyectos Parado (Detenido), uno con dependencias de Node.js faltantes y otro con la base de datos detenida; y relatorios-exemplo Com problema (Con problema), con Ver logs."></picture></figure>
+        <p class="stage-note"><span>Encuentra tus proyectos y consulta el estado de cada uno.</span> <span>Las capturas de la versión 1.0.0-alpha.2 muestran la interfaz en portugués con proyectos de ejemplo.</span></p>
       </div>
     </section>
     <section class="real-captures wrap" id="capturas" aria-labelledby="captures-title">
-      <div class="real-captures-intro"><p class="section-kicker">CAPTURAS REALES</p><h2 id="captures-title">Mira la app de verdad</h2><p>La demostración de arriba es una simulación. Aquí están pantallas reales de la Alpha 9, con proyectos de ejemplo: del proyecto detenido al sitio respondiendo.</p></div>
-      <div class="real-captures-stage">
-        <div class="product-window real-demo" id="demo-real" role="region" aria-label="Capturas reales de LocalCodePilot">
-          <div class="window-top"><span class="window-mark"><span>◈</span> localcodepilot <small>/ alpha 9</small></span><span class="window-caption">CAPTURAS REALES · DATOS DE EJEMPLO</span><span class="window-controls" aria-hidden="true">● ● ●</span></div>
-          <figure class="real-demo-figure">
-            <picture>
-              <source id="real-demo-mobile" media="(max-width: 640px)" srcset="../demo/demo-3-rodando-m.jpg" width="494" height="86">
-              <img id="real-demo-image" src="../demo/demo-3-rodando.jpg" width="1264" height="792" fetchpriority="high" decoding="async" alt="Proyecto de ejemplo loja-exemplo en ejecución (Rodando), con Sitio respondiendo en localhost:4321 y las acciones Abrir sitio, Ver logs y Detener.">
-            </picture>
-            <figcaption aria-live="polite" aria-atomic="true">
-              <span class="real-demo-counter" id="real-demo-counter" hidden></span>
-              <strong id="real-demo-title" tabindex="-1">Mira LocalCodePilot en acción</strong>
-              <span id="real-demo-caption">Capturas reales de la Alpha 9, con proyectos de ejemplo.</span>
-              <span class="real-demo-lang">La interfaz de la aplicación está actualmente en portugués.</span>
-            </figcaption>
-          </figure>
-          <div class="real-demo-controls">
-            <button type="button" id="real-demo-start" class="demo-run" hidden>Ver el paso a paso <span aria-hidden="true">→</span></button>
-            <button type="button" id="real-demo-prev" class="demo-reset" hidden>Anterior</button>
-            <button type="button" id="real-demo-next" class="demo-run" hidden>Siguiente</button>
-          </div>
-          <ol class="real-demo-steps" aria-label="Paso a paso">
-            <li><button type="button" data-step="0" disabled>Proyecto detenido</button><p>Instala las dependencias para poder iniciar este proyecto.</p></li>
-            <li><button type="button" data-step="1" disabled>Confirma antes de iniciar</button><p>Revisa el comando antes de la primera ejecución.</p></li>
-            <li><button type="button" data-step="2" disabled>Sitio respondiendo</button><p>El proyecto está en ejecución y el sitio está respondiendo.</p></li>
-            <li><button type="button" data-step="3" disabled>Abre el sitio o mira los logs</button><p>En la lista de Proyectos, abre el sitio, mira los logs o accede a los detalles técnicos.</p></li>
-          </ol>
-          <div class="terminal-footer"><span>Interfaz real de la Alpha 9</span><span>PROYECTOS DE EJEMPLO</span></div>
-        </div>
+      <div class="real-captures-intro"><p class="section-kicker">CAPTURAS REALES</p><h2 id="captures-title">Conoce la aplicación</h2><p>Encuentra un proyecto, entiende su estado y ve qué hacer después.</p></div>
+      <div class="shots-grid">
+        <figure class="shot-frame"><picture><source media="(max-width: 640px)" srcset="../demo/pagina-do-projeto-m.jpg" width="560" height="160"><img src="../demo/pagina-do-projeto.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Página del proyecto loja-exemplo: Rodando (En ejecución), sitio respondiendo en localhost:4321, con Abrir site (Abrir sitio), Ver logs, Parar o projeto (Detener el proyecto) y Abrir no VS Code; debajo, Lo que se ejecuta, Base de datos, Logs y Detalles técnicos."></picture><figcaption>Abre un proyecto para ver su estado, la dirección, lo que se ejecuta y las acciones disponibles.</figcaption></figure>
+        <figure class="shot-frame"><picture><source media="(max-width: 640px)" srcset="../demo/dados-de-conexao-m.jpg" width="534" height="372"><img src="../demo/dados-de-conexao.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="Ventana Alterar a conexão do banco? (¿Cambiar la conexión de la base de datos?) de pedidos-exemplo, con nombre de la base de datos, usuario y nueva contraseña vacía, y el aviso de que LocalCodePilot cambiará DB_USERNAME en .env, guardará una copia de la configuración anterior y volverá a probar la conexión."></picture><figcaption>Revisa los datos de conexión que usa el proyecto antes de cambiarlos.</figcaption></figure>
       </div>
     </section>
     <section class="diagnostic-band wrap" aria-labelledby="diagnostic-title"><div><p class="section-kicker">LOCAL / DEV / CONTROL</p><h2 id="diagnostic-title">Tu flujo merece un copiloto.</h2><p>Abre el proyecto. Entiende qué está activo. Encuentra el siguiente paso sin perder el contexto.</p></div><div class="diagnostic-chips" aria-hidden="true"><span><i></i> PROJECTS</span><span><i></i> PROCESSES</span><span><i></i> PORTS</span><span><i></i> LOGS</span></div></section>

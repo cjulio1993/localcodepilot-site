@@ -5,8 +5,8 @@ Languages: Portuguese at `/`, English at `/en/`, Spanish at `/es/`.
 
 Edit `index.html` for the Portuguese source and `translations.json` for English
 and Spanish text. Run `python build_locales.py` and commit the generated
-`en/index.html` and `es/index.html` pages. All versions share `styles.css` and
-`demo.js`; terminal messages are localized in `demo.js`. The landing pages also
+`en/index.html` and `es/index.html` pages. All versions share `styles.css` and the
+screenshots in `demo/`; there is no simulated demo or `demo.js`. The landing pages also
 load `experience.css` for their visual design; documentation keeps `styles.css`.
 The landing-page theme toggle follows the system on first visit and stores a
 manual light/dark choice in browser local storage through `theme.js`.
@@ -55,7 +55,9 @@ magnifying glass and a visible border (Ctrl+F / Cmd+F, Esc clears), and Ambiente
 connections needing attention. The home "Novidade" area keeps one sentence about the
 Projects list for first-time visitors. The blog post `blog/localcodepilot-1-0-alpha-2/`
 (PT and EN) describes only what is in the published release; the 1.0.0-alpha.1 post stays
-online. The real screenshots section still shows Alpha 9 captures and is labelled as such.
+online. The hero and the "Veja o aplicativo" section show real 1.0.0-alpha.2 screenshots
+(`demo/projetos`, `demo/pagina-do-projeto`, `demo/dados-de-conexao`, each with a `-m` crop for
+phones), taken from an isolated test instance with sample projects in `C:\projetos-exemplo`.
 
 Container commands are shown before confirmation. Docker or Podman must be installed;
 when the engine is stopped, the app offers to turn it on, with confirmation.

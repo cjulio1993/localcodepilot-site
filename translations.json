@@ -380,9 +380,9 @@
     "listos para continuar."
   ],
   [
-    "Encontre seus projetos em uma lista e veja o estado, o motivo quando há um problema e a próxima ação. Clique em Iniciar: o LocalCodePilot prepara o que falta, sempre com confirmação, e mostra endereço, portas e logs no mesmo lugar.",
-    "Find your projects in one list and see each one’s status, the reason when something is wrong, and the next action. Click Iniciar (Start): LocalCodePilot prepares what is missing, always with your confirmation, and shows address, ports, and logs in one place.",
-    "Encuentra tus proyectos en una lista y consulta el estado, el motivo cuando hay un problema y la próxima acción. Haz clic en Iniciar: LocalCodePilot prepara lo que falta, siempre con tu confirmación, y muestra dirección, puertos y registros en un solo lugar."
+    "Encontre seus projetos em uma lista e veja o estado, o motivo quando há um problema e a próxima ação. Ao iniciar, acompanhe o estado, o endereço, as portas e os logs.",
+    "Find your projects in one list and see each one’s status, the reason when something is wrong, and the next action. Once a project starts, follow its status, address, ports, and logs.",
+    "Encuentra tus proyectos en una lista y consulta el estado, el motivo cuando hay un problema y la próxima acción. Al iniciar, sigue el estado, la dirección, los puertos y los registros."
   ],
   [
     "1.0.0-alpha.2 · publicada em 9 de dezembro de 2026 · Open source",
@@ -440,9 +440,9 @@
     "Más de 15 lenguajes"
   ],
   [
-    "Node, PHP, Python, .NET, Ruby, Elixir, Zig e outras. O app instala as dependências e, quando a linguagem falta, oferece instalá-la.",
-    "Node, PHP, Python, .NET, Ruby, Elixir, Zig, and more. The app installs dependencies and, when the language is missing, offers to install it.",
-    "Node, PHP, Python, .NET, Ruby, Elixir, Zig y otros. La app instala las dependencias y, cuando falta el lenguaje, ofrece instalarlo."
+    "Reconhece projetos de mais de 15 linguagens, como Node, PHP, Python, .NET, Ruby, Elixir e Zig, e instala as dependências dos projetos compatíveis. No Windows, quando a linguagem falta, Preparar ambiente pode instalá-la pelo winget.",
+    "It recognizes projects in more than 15 languages, such as Node, PHP, Python, .NET, Ruby, Elixir, and Zig, and installs dependencies for supported projects. On Windows, when the language is missing, Preparar ambiente (Prepare environment) can install it with winget.",
+    "Reconoce proyectos de más de 15 lenguajes, como Node, PHP, Python, .NET, Ruby, Elixir y Zig, e instala las dependencias de los proyectos compatibles. En Windows, cuando falta el lenguaje, Preparar ambiente puede instalarlo con winget."
   ],
   [
     "Banco de dados do projeto",
@@ -460,9 +460,9 @@
     "Docker y Podman"
   ],
   [
-    "Inicia ambientes Compose depois de mostrar o comando e liga o motor parado, com confirmação. Um projeto não mexe nos containers de outro.",
-    "It starts Compose environments after showing the command and turns on a stopped engine, with confirmation. One project never touches another project’s containers.",
-    "Inicia entornos Compose después de mostrar el comando y enciende el motor detenido, con confirmación. Un proyecto no toca los contenedores de otro."
+    "Inicia ambientes Compose depois de mostrar o comando e liga o motor parado, com confirmação. Quando há conflito entre ambientes Compose, o app bloqueia a ação e explica o motivo.",
+    "It starts Compose environments after showing the command and turns on a stopped engine, with confirmation. When Compose environments conflict, the app blocks the action and explains why.",
+    "Inicia entornos Compose después de mostrar el comando y enciende el motor detenido, con confirmación. Cuando hay conflicto entre entornos Compose, la app bloquea la acción y explica el motivo."
   ],
   [
     "Laravel",
@@ -470,9 +470,9 @@
     "Laravel"
   ],
   [
-    "Roda as migrations pendentes antes de iniciar, depois da sua confirmação, e nunca apaga o banco.",
-    "It runs pending migrations before starting, after you confirm, and never wipes the database.",
-    "Ejecuta las migraciones pendientes antes de iniciar, después de tu confirmación, y nunca borra la base de datos."
+    "Roda as migrations pendentes antes de iniciar, depois da sua confirmação. Nunca roda comandos que apagam dados, como migrate:fresh ou db:wipe.",
+    "It runs pending migrations before starting, after you confirm. It never runs commands that erase data, such as migrate:fresh or db:wipe.",
+    "Ejecuta las migraciones pendientes antes de iniciar, después de tu confirmación. Nunca ejecuta comandos que borran datos, como migrate:fresh o db:wipe."
   ],
   [
     "02 / O QUE JÁ FAZ",
@@ -490,9 +490,9 @@
     "ya prepara por ti."
   ],
   [
-    "Recursos da versão publicada. Toda ação que muda o seu computador pede confirmação antes.",
-    "Features of the published version. Every action that changes your computer asks for confirmation first.",
-    "Funciones de la versión publicada. Toda acción que cambia tu computadora pide confirmación antes."
+    "Recursos da versão publicada. Antes de executar comandos ou preparar componentes nos fluxos abaixo, o app mostra o que fará e pede sua confirmação.",
+    "Features of the published version. Before running commands or preparing components in the flows below, the app shows what it will do and asks you to confirm.",
+    "Funciones de la versión publicada. Antes de ejecutar comandos o preparar componentes en los flujos de abajo, la app muestra lo que hará y pide tu confirmación."
   ],
   [
     "Ver linguagens e limitações no GitHub",

@@ -14,6 +14,7 @@
 - [Home (English)](https://localcodepilot.com.br/en/)
 - [Home (Spanish)](https://localcodepilot.com.br/es/)
 - [What changed in 1.0.0-alpha.2](https://localcodepilot.com.br/en/blog/localcodepilot-1-0-alpha-2/)
+- [What's new, all versions](https://localcodepilot.com.br/en/whats-new/)
 - [Release notes 1.0.0-alpha.2](https://github.com/cjulio1993/LocalCodePilot/releases/tag/v1.0.0-alpha.2): downloads, checksums and limitations
 
 ## Guides

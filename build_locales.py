@@ -90,11 +90,14 @@ for language, column in [('en', 1), ('es', 2)]:
                             'property="og:locale" content="en_US"' if language == 'en' else 'property="og:locale" content="es_ES"')
     if language == 'en':
         output = output.replace('href="docs/primeiros-passos/"', 'href="docs/getting-started/"')
+        output = output.replace('href="novidades/"', 'href="whats-new/"')
         output = output.replace('href="blog/porta-em-uso-windows/"', 'href="blog/port-already-in-use-windows/"')
         output = output.replace('href="blog/organizar-projetos-locais/"', 'href="blog/organize-local-projects/"')
         output = output.replace('href="blog/localcodepilot-1-0-alpha-2/"', 'href="blog/localcodepilot-1-0-alpha-2/"')
     else:
         output = output.replace('href="docs/primeiros-passos/"', 'href="../en/docs/getting-started/"')
+        output = output.replace('href="novidades/"', 'href="../en/whats-new/"')
+        output = output.replace('Ver todas las versiones <span', 'Ver todas las versiones (en inglés) <span')
         output = output.replace('href="blog/porta-em-uso-windows/"', 'href="../en/blog/port-already-in-use-windows/"')
         output = output.replace('href="blog/organizar-projetos-locais/"', 'href="../en/blog/organize-local-projects/"')
         output = output.replace('href="blog/localcodepilot-1-0-alpha-2/"', 'href="../en/blog/localcodepilot-1-0-alpha-2/"')

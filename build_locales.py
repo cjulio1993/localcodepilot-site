@@ -8,6 +8,39 @@ ROOT = Path(__file__).resolve().parent
 SOURCE = (ROOT / 'index.html').read_text(encoding='utf-8')
 ROWS = json.loads((ROOT / 'translations.json').read_text(encoding='utf-8'))
 
+
+def structured_data(page, url, language):
+    """WebSite, SoftwareApplication and FAQPage, built from the visible text of the page."""
+    def text(fragment):
+        return html.unescape(re.sub(r'<[^>]+>', '', fragment)).strip()
+    description = html.unescape(re.search(r'<meta name="description" content="([^"]*)"', page).group(1))
+    faq = [{'@type': 'Question', 'name': text(q), 'acceptedAnswer': {'@type': 'Answer', 'text': text(a)}}
+           for q, a in re.findall(r'<details><summary>(.*?)</summary>(.*?)</details>', page, re.S)]
+    graph = [
+        {'@type': 'WebSite', '@id': 'https://localcodepilot.com.br/#website', 'name': 'LocalCodePilot',
+         'url': 'https://localcodepilot.com.br/', 'inLanguage': ['pt-BR', 'en', 'es']},
+        {'@type': 'SoftwareApplication', '@id': 'https://localcodepilot.com.br/#app', 'name': 'LocalCodePilot',
+         'url': url, 'inLanguage': language, 'description': description,
+         'applicationCategory': 'DeveloperApplication', 'operatingSystem': 'Windows 10, Windows 11, macOS (experimental)',
+         'softwareVersion': '1.0.0-alpha.2', 'dateModified': '2026-12-09',
+         'downloadUrl': 'https://github.com/cjulio1993/LocalCodePilot/releases/tag/v1.0.0-alpha.2',
+         'image': 'https://localcodepilot.com.br/og-image.png',
+         'screenshot': 'https://localcodepilot.com.br/demo/projetos.jpg',
+         'license': 'https://opensource.org/licenses/MIT', 'isAccessibleForFree': True,
+         'sameAs': ['https://github.com/cjulio1993/LocalCodePilot'],
+         'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'BRL'}},
+    ]
+    if faq:
+        graph.append({'@type': 'FAQPage', '@id': url + '#perguntas', 'inLanguage': language, 'mainEntity': faq})
+    data = json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False, separators=(',', ':'))
+    data = data.replace('</', '<\\/')
+    return re.sub(r'<script type="application/ld\+json">.*?</script>',
+                  lambda _: f'<script type="application/ld+json">{data}</script>', page, count=1, flags=re.S)
+
+
+SOURCE = structured_data(SOURCE, 'https://localcodepilot.com.br/', 'pt-BR')
+(ROOT / 'index.html').write_text(SOURCE, encoding='utf-8')
+
 for language, column in [('en', 1), ('es', 2)]:
     translations = {row[0]: row[column] for row in ROWS}
     translations['Idioma'] = 'Language' if language == 'en' else 'Idioma'
@@ -70,5 +103,6 @@ for language, column in [('en', 1), ('es', 2)]:
         output = output.replace('Cómo organizar proyectos locales sin perder contexto</a>', 'Cómo organizar proyectos locales sin perder contexto (en inglés)</a>')
     destination = ROOT / language
     destination.mkdir(exist_ok=True)
+    output = structured_data(output, f'https://localcodepilot.com.br/{language}/', language)
     (destination / 'index.html').write_text(output, encoding='utf-8')
     print(f'Generated {language}/index.html')

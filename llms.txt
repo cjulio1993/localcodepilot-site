@@ -1,0 +1,33 @@
+# LocalCodePilot
+
+> LocalCodePilot is an open-source desktop app (Rust, MIT license) that lists your local development projects, shows each one's status and next action, and starts supported projects. It shows the address, ports and logs of what runs, and asks for confirmation before running commands or preparing components such as databases or containers.
+
+- Current version: 1.0.0-alpha.2, released on 2026-12-09 (public alpha).
+- Platforms: Windows 10/11 x64 (installer and portable ZIP); universal macOS DMG (experimental, not yet tested on a real Mac); Linux has automated tests only, no package.
+- The interface is in Portuguese. This site is in Portuguese, English and Spanish.
+- Files are not code-signed: compare the SHA-256 with SHA256SUMS.txt before opening.
+- Last reviewed: 2026-12-09. Only features of published releases are described here.
+
+## Product
+
+- [Home (Portuguese)](https://localcodepilot.com.br/): what the app does, real screenshots, FAQ and downloads
+- [Home (English)](https://localcodepilot.com.br/en/)
+- [Home (Spanish)](https://localcodepilot.com.br/es/)
+- [What changed in 1.0.0-alpha.2](https://localcodepilot.com.br/en/blog/localcodepilot-1-0-alpha-2/)
+- [Release notes 1.0.0-alpha.2](https://github.com/cjulio1993/LocalCodePilot/releases/tag/v1.0.0-alpha.2): downloads, checksums and limitations
+
+## Guides
+
+- [Getting started on Windows](https://localcodepilot.com.br/en/docs/getting-started/): download, verify SHA-256, install, first project
+- [Port 3000 already in use on Windows](https://localcodepilot.com.br/en/blog/port-already-in-use-windows/)
+- [Organize local projects without losing context](https://localcodepilot.com.br/en/blog/organize-local-projects/)
+
+## Source
+
+- [GitHub repository](https://github.com/cjulio1993/LocalCodePilot): source code, README (supported languages and limitations), CHANGELOG
+- [License (MIT)](https://github.com/cjulio1993/LocalCodePilot/blob/main/LICENSE)
+
+## Optional
+
+- [What changed in 1.0.0-alpha.1](https://localcodepilot.com.br/en/blog/localcodepilot-1-0-alpha-1/)
+- [Sitemap](https://localcodepilot.com.br/sitemap.xml)

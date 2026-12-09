@@ -38,27 +38,30 @@ editing the website does not publish messages or create external backlinks.
 
 ## Current release
 
-The download links point to `1.0.0-alpha.1`. The main Windows button downloads the
-installer (`LocalCodePilotSetup-1.0.0-alpha.1-windows-x64.exe`; up to alpha 8 it was
+The download links point to `1.0.0-alpha.2`. The main Windows button downloads the
+installer (`LocalCodePilotSetup-1.0.0-alpha.2-windows-x64.exe`; up to alpha 8 it was
 named `LocalCodePilot-<version>-windows-x64-setup.exe`); the portable ZIP and
 `SHA256SUMS.txt` are linked under the download cards. The files are not digitally
 signed in this release, so the download section asks visitors to compare the SHA-256
 with `SHA256SUMS.txt` before opening, then explains Windows' "More info > Run anyway"
-step. It also tells Alpha 10 users to use "Atualizar agora".
+step. It also tells 1.0.0-alpha.1 users to use "Atualizar agora".
 
-This release's message is "your projects at the center": Projects is the home screen
-(rows with state, reason, address and the current action), each project has its own
-page, the sidebar has Projetos, Ambiente, Ajuda and Configurações, and only the four
-states are used. Iniciar can turn on a stopped Docker or Podman and run pending Laravel
-migrations, always with confirmation. The blog post `blog/localcodepilot-1-0-alpha-1/`
-(PT and EN) describes only what is in the published release. The real screenshots
-section still shows Alpha 9 captures and is labelled as such.
+This release's message is "database connection settings in the app and visible search":
+on the project page, Banco de dados lets you change the database name, user and password
+the project uses (only the changed keys in `.env`, `.env.local` or `wp-config.php`, with
+confirmation, a new connection test and "Desfazer a alteração"; it creates no database
+or user, and never writes a password to a Git-tracked file). Projects search has a
+magnifying glass and a visible border (Ctrl+F / Cmd+F, Esc clears), and Ambiente groups
+connections needing attention. The home "Novidade" area keeps one sentence about the
+Projects list for first-time visitors. The blog post `blog/localcodepilot-1-0-alpha-2/`
+(PT and EN) describes only what is in the published release; the 1.0.0-alpha.1 post stays
+online. The real screenshots section still shows Alpha 9 captures and is labelled as such.
 
 Container commands are shown before confirmation. Docker or Podman must be installed;
 when the engine is stopped, the app offers to turn it on, with confirmation.
 ## Platform downloads
 
-Windows cards link to the official 1.0.0-alpha.1 installer; the portable ZIP is a secondary link. The standalone
+Windows cards link to the official 1.0.0-alpha.2 installer; the portable ZIP is a secondary link. The standalone
 EXE is an update asset, not advertised as an installer. The macOS card links to
 the experimental universal DMG for Intel and Apple Silicon. Linux remains
 informational. Platform icons are local SVG assets shared across all languages.

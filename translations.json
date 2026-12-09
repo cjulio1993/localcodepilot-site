@@ -290,14 +290,14 @@
     "PRÓXIMAMENTE"
   ],
   [
-    "Versão 1.0.0-alpha.1 · Windows x64 e macOS universal experimental. Os arquivos não têm assinatura digital: antes de abrir, compare o SHA-256 do arquivo baixado com o publicado em SHA256SUMS.txt. Só se forem iguais, abra o arquivo; se o Windows avisar, clique em Mais informações e depois em Executar assim mesmo.",
-    "Version 1.0.0-alpha.1 · Windows x64 and experimental universal macOS. The files are not digitally signed: before opening, compare the SHA-256 of the downloaded file with the one published in SHA256SUMS.txt. Only if they match, open the file; if Windows warns you, click More info and then Run anyway.",
-    "Versión 1.0.0-alpha.1 · Windows x64 y macOS universal experimental. Los archivos no tienen firma digital: antes de abrirlos, compara el SHA-256 del archivo descargado con el publicado en SHA256SUMS.txt. Solo si coinciden, abre el archivo; si Windows te avisa, haz clic en Más información y luego en Ejecutar de todas formas."
+    "Versão 1.0.0-alpha.2 · Windows x64 e macOS universal experimental. Os arquivos não têm assinatura digital: antes de abrir, compare o SHA-256 do arquivo baixado com o publicado em SHA256SUMS.txt. Só se forem iguais, abra o arquivo; se o Windows avisar, clique em Mais informações e depois em Executar assim mesmo.",
+    "Version 1.0.0-alpha.2 · Windows x64 and experimental universal macOS. The files are not digitally signed: before opening, compare the SHA-256 of the downloaded file with the one published in SHA256SUMS.txt. Only if they match, open the file; if Windows warns you, click More info and then Run anyway.",
+    "Versión 1.0.0-alpha.2 · Windows x64 y macOS universal experimental. Los archivos no tienen firma digital: antes de abrirlos, compara el SHA-256 del archivo descargado con el publicado en SHA256SUMS.txt. Solo si coinciden, abre el archivo; si Windows te avisa, haz clic en Más información y luego en Ejecutar de todas formas."
   ],
   [
-    "Já usa a Alpha 10? Use Atualizar agora no app.",
-    "Already using Alpha 10? Use Update now in the app.",
-    "¿Ya usas la Alpha 10? Usa Actualizar ahora en la app."
+    "Já usa a 1.0.0-alpha.1? Use Atualizar agora no app.",
+    "Already using 1.0.0-alpha.1? Use Atualizar agora (Update now) in the app.",
+    "¿Ya usas 1.0.0-alpha.1? Usa Atualizar agora (Actualizar ahora) en la app."
   ],
   [
     "Baixar DMG experimental · Intel e Apple Silicon",
@@ -500,24 +500,24 @@
     "Demostración interactiva"
   ],
   [
-    "Novidade · 1.0.0-alpha.1",
-    "New · 1.0.0-alpha.1",
-    "Novedad · 1.0.0-alpha.1"
+    "Novidade · 1.0.0-alpha.2",
+    "What’s new · 1.0.0-alpha.2",
+    "Novedad · 1.0.0-alpha.2"
   ],
   [
-    "Seus projetos no centro: uma lista com o estado de cada um e uma página por projeto.",
-    "Your projects at the center: one list with the state of each and a page per project.",
-    "Tus proyectos en el centro: una lista con el estado de cada uno y una página por proyecto."
+    "Corrija os dados de conexão do banco pelo app e encontre a busca de Projetos.",
+    "Edit database connection settings in the app and find Projects search.",
+    "Cambia los datos de conexión a la base de datos desde la app y encuentra la búsqueda de Proyectos."
   ],
   [
-    "É a primeira versão do caminho para a 1.0.",
-    "It is the first version on the road to 1.0.",
-    "Es la primera versión del camino hacia la 1.0."
+    "Mais clareza para encontrar projetos e conexões que precisam de atenção.",
+    "A clearer view of projects and connections needing attention.",
+    "Más claridad para encontrar proyectos y conexiones que necesitan atención."
   ],
   [
-    "Projetos é a tela inicial: cada linha mostra o estado (Rodando, Parado, Iniciando ou Com problema, sempre com o motivo), o endereço e a ação do momento. A página do projeto reúne Resumo, O que roda, Banco de dados, Logs e Detalhes técnicos. A barra lateral ficou com Projetos, Ambiente, Ajuda e Configurações, e a busca encontra projeto, serviço, porta ou container. Iniciar também liga o Docker ou o Podman parado e roda as migrations pendentes do Laravel, sempre com confirmação.",
-    "Projects is the home screen: each row shows the state (Running, Stopped, Starting or Has a problem, always with the reason), the address and the action for that moment. The project page brings together Summary, What runs, Database, Logs and Technical details. The sidebar now has Projects, Environment, Help and Settings, and search finds a project, service, port or container. Start also turns on a stopped Docker or Podman and runs pending Laravel migrations, always with confirmation.",
-    "Proyectos es la pantalla inicial: cada fila muestra el estado (En ejecución, Detenido, Iniciando o Con problema, siempre con el motivo), la dirección y la acción del momento. La página del proyecto reúne Resumen, Qué se ejecuta, Base de datos, Registros y Detalles técnicos. La barra lateral ahora tiene Proyectos, Entorno, Ayuda y Configuración, y la búsqueda encuentra proyecto, servicio, puerto o contenedor. Iniciar también enciende Docker o Podman detenidos y ejecuta las migraciones pendientes de Laravel, siempre con confirmación."
+    "Projetos reúne a lista e a busca; cada projeto tem sua própria página. Em Banco de dados, altere os dados de conexão usados pelo projeto, confira o arquivo antes de confirmar e veja o resultado do novo teste. A busca agora está visível, e Ambiente agrupa as conexões que precisam de atenção. A alteração não cria banco nem usuário no servidor.",
+    "Projects brings together the list and search, and each project has its own page. In Banco de dados (Database), edit the connection settings your project uses, check the file before confirming, and see the result of a new connection test. Search is now visible, and Ambiente (Environment) groups connections needing attention. The edit does not create a database or user on the server.",
+    "Projetos (Proyectos) reúne la lista y la búsqueda, y cada proyecto tiene su propia página. En Banco de dados (Base de datos), cambia los datos de conexión que usa tu proyecto, comprueba el archivo antes de confirmar y consulta el resultado de una nueva prueba. La búsqueda ahora es visible y Ambiente (Entorno) agrupa las conexiones que necesitan atención. El cambio no crea una base de datos ni un usuario en el servidor."
   ],
   [
     "Ler as notas da versão",
@@ -775,13 +775,13 @@
     "La demostración de arriba es una simulación. Aquí están pantallas reales de la Alpha 9, con proyectos de ejemplo: del proyecto detenido al sitio respondiendo."
   ],
   [
-    "O que mudou na 1.0.0-alpha.1",
-    "What changed in 1.0.0-alpha.1",
-    "Qué cambió en la 1.0.0-alpha.1"
+    "O que mudou na 1.0.0-alpha.2",
+    "What changed in 1.0.0-alpha.2",
+    "Qué cambió en 1.0.0-alpha.2"
   ],
   [
-    "A nova lista de projetos, a página de cada projeto e o que o Iniciar passou a fazer sozinho.",
-    "The new project list, the page for each project and what Start now does on its own.",
-    "La nueva lista de proyectos, la página de cada proyecto y lo que Iniciar ahora hace solo."
+    "Dados de conexão pelo app, busca visível e conexões que precisam de atenção.",
+    "Connection settings in the app, visible search, and connections needing attention.",
+    "Datos de conexión desde la app, búsqueda visible y conexiones que necesitan atención."
   ]
 ]

@@ -600,9 +600,9 @@
     "Abre un proyecto para ver su estado, la dirección, lo que se ejecuta y las acciones disponibles."
   ],
   [
-    "Confira os dados de conexão usados pelo projeto antes de alterá-los.",
-    "Review the connection details used by the project before changing them.",
-    "Revisa los datos de conexión que usa el proyecto antes de cambiarlos."
+    "Veja como o aplicativo confirma uma alteração nos dados de conexão do projeto.",
+    "See how the app confirms a change to the project’s connection details.",
+    "Mira cómo la aplicación confirma un cambio en los datos de conexión del proyecto."
   ],
   [
     "Tela Projetos do LocalCodePilot com cinco projetos de exemplo: loja-exemplo Rodando, com site respondendo em localhost:4321; três projetos Parados, um com dependências de Node.js faltando e outro com o banco de dados parado; e relatorios-exemplo Com problema, com Ver logs.",
@@ -618,5 +618,10 @@
     "Janela Alterar a conexão do banco? do projeto pedidos-exemplo, com Nome do banco, Usuário e Nova senha em branco, e o aviso de que o LocalCodePilot vai alterar DB_USERNAME em .env, guardar uma cópia da configuração anterior e testar a conexão novamente.",
     "Alterar a conexão do banco? (Change the database connection?) window for pedidos-exemplo, with database name, user and an empty new password, and the notice that LocalCodePilot will change DB_USERNAME in .env, keep a copy of the previous settings and test the connection again.",
     "Ventana Alterar a conexão do banco? (¿Cambiar la conexión de la base de datos?) de pedidos-exemplo, con nombre de la base de datos, usuario y nueva contraseña vacía, y el aviso de que LocalCodePilot cambiará DB_USERNAME en .env, guardará una copia de la configuración anterior y volverá a probar la conexión."
+  ],
+  [
+    "Abrir a captura ampliada:",
+    "Open the full-size screenshot:",
+    "Abrir la captura ampliada:"
   ]
 ]

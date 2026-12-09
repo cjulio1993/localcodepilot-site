@@ -50,106 +50,6 @@
     "Mira cómo funciona"
   ],
   [
-    "01 / O PRODUTO",
-    "01 / THE PRODUCT",
-    "01 / EL PRODUCTO"
-  ],
-  [
-    "Descubra",
-    "Discover",
-    "Descubre"
-  ],
-  [
-    "Seus projetos aparecem a partir dos diretórios que você escolhe, sem cadastrar cada pasta manualmente.",
-    "Discover projects in the directories you choose, without adding each folder manually.",
-    "Descubre proyectos en los directorios que elijas, sin añadir cada carpeta manualmente."
-  ],
-  [
-    "Reconheça",
-    "Understand",
-    "Comprende"
-  ],
-  [
-    "Identifique as tecnologias e a estrutura de cada projeto, inclusive quando vários projetos compartilham um repositório.",
-    "Identify each project's technologies and structure, even when multiple projects share a repository.",
-    "Identifica las tecnologías y la estructura de cada proyecto, incluso cuando varios comparten un repositorio."
-  ],
-  [
-    "Explore",
-    "Explore",
-    "Explora"
-  ],
-  [
-    "Consulte seus projetos no desktop ou no terminal e encontre as informações de que precisa para seguir trabalhando.",
-    "Browse your projects on your desktop or in your terminal and find the information you need to keep working.",
-    "Consulta tus proyectos desde el escritorio o la terminal y encuentra la información que necesitas para seguir trabajando."
-  ],
-  [
-    "02 / RECURSOS",
-    "02 / FEATURES",
-    "02 / FUNCIONES"
-  ],
-  [
-    "Explore os recursos no GitHub",
-    "Explore features on GitHub",
-    "Explora las funciones en GitHub"
-  ],
-  [
-    "03 / EVOLUÇÃO DO PRODUTO",
-    "03 / PRODUCT ROADMAP",
-    "03 / EVOLUCIÓN DEL PRODUCTO"
-  ],
-  [
-    "Construído com uma direção clara.",
-    "Built with a clear direction.",
-    "Un producto con una dirección clara."
-  ],
-  [
-    "A alpha pública já está disponível para Windows. Veja o que ela entrega e para onde o produto segue.",
-    "The public alpha is now available for Windows. See what it includes and where the product is heading.",
-    "La alpha pública ya está disponible para Windows. Descubre qué incluye y hacia dónde avanza el producto."
-  ],
-  [
-    "DISPONÍVEL NA ALPHA",
-    "AVAILABLE IN ALPHA",
-    "DISPONIBLE EN LA ALPHA"
-  ],
-  [
-    "Execução local",
-    "Local execution",
-    "Ejecución local"
-  ],
-  [
-    "Clique em Iniciar em projetos de mais de 15 linguagens. O app instala as dependências, avisa quando a porta está ocupada e oferece Tentar de novo.",
-    "Click Start on projects in more than 15 languages. The app installs the dependencies, warns you when the port is taken, and offers Try again.",
-    "Haz clic en Iniciar en proyectos de más de 15 lenguajes. La app instala las dependencias, avisa cuando el puerto está ocupado y ofrece Intentar de nuevo."
-  ],
-  [
-    "Containers com execução controlada",
-    "Containers with controlled execution",
-    "Containers con ejecución controlada"
-  ],
-  [
-    "Valide, inicie, consulte logs, interrompa e construa ambientes com Docker ou Podman. Cada comando é exibido para confirmação.",
-    "Validate, start, inspect logs, stop, and build environments with Docker or Podman. Every command is shown for confirmation.",
-    "Valida, inicia, consulta logs, detén y construye entornos con Docker o Podman. Cada comando se muestra para confirmación."
-  ],
-  [
-    "VISÃO FUTURA",
-    "LOOKING AHEAD",
-    "VISIÓN A FUTURO"
-  ],
-  [
-    "Contexto conectado",
-    "Connected context",
-    "Contexto conectado"
-  ],
-  [
-    "Explorar integrações que ajudem a retomar o trabalho entre projetos e ferramentas.",
-    "Explore integrations that help you pick up work across projects and tools.",
-    "Explorar integraciones que te ayuden a retomar el trabajo entre proyectos y herramientas."
-  ],
-  [
     "BAIXE O LOCALCODEPILOT",
     "DOWNLOAD LOCALCODEPILOT",
     "DESCARGA LOCALCODEPILOT"
@@ -173,11 +73,6 @@
     "Preferências de privacidade",
     "Privacy preferences",
     "Preferencias de privacidad"
-  ],
-  [
-    "Atualizações sob controle",
-    "Updates under control",
-    "Actualizaciones bajo control"
   ],
   [
     "LocalCodePilot | Projetos, processos e portas no Windows",
@@ -290,9 +185,9 @@
     "PRÓXIMAMENTE"
   ],
   [
-    "Versão 1.0.0-alpha.2 · Windows x64 e macOS universal experimental. Os arquivos não têm assinatura digital: antes de abrir, compare o SHA-256 do arquivo baixado com o publicado em SHA256SUMS.txt. Só se forem iguais, abra o arquivo; se o Windows avisar, clique em Mais informações e depois em Executar assim mesmo.",
-    "Version 1.0.0-alpha.2 · Windows x64 and experimental universal macOS. The files are not digitally signed: before opening, compare the SHA-256 of the downloaded file with the one published in SHA256SUMS.txt. Only if they match, open the file; if Windows warns you, click More info and then Run anyway.",
-    "Versión 1.0.0-alpha.2 · Windows x64 y macOS universal experimental. Los archivos no tienen firma digital: antes de abrirlos, compara el SHA-256 del archivo descargado con el publicado en SHA256SUMS.txt. Solo si coinciden, abre el archivo; si Windows te avisa, haz clic en Más información y luego en Ejecutar de todas formas."
+    "Versão 1.0.0-alpha.2, publicada em 9 de dezembro de 2026 · Windows x64 e macOS universal experimental. Os arquivos não têm assinatura digital: antes de abrir, compare o SHA-256 do arquivo baixado com o publicado em SHA256SUMS.txt. Só se forem iguais, abra o arquivo; se o Windows avisar, clique em Mais informações e depois em Executar assim mesmo.",
+    "Version 1.0.0-alpha.2, released on December 9, 2026 · Windows x64 and experimental universal macOS. The files are not digitally signed: before opening, compare the SHA-256 of the downloaded file with the one published in SHA256SUMS.txt. Only if they match, open the file; if Windows warns you, click More info and then Run anyway.",
+    "Versión 1.0.0-alpha.2, publicada el 9 de diciembre de 2026 · Windows x64 y macOS universal experimental. Los archivos no tienen firma digital: antes de abrirlos, compara el SHA-256 del archivo descargado con el publicado en SHA256SUMS.txt. Solo si coinciden, abre el archivo; si Windows te avisa, haz clic en Más información y luego en Ejecutar de todas formas."
   ],
   [
     "Já usa a 1.0.0-alpha.1? Use Atualizar agora no app.",
@@ -313,126 +208,6 @@
     "O COCKPIT DO SEU DESENVOLVIMENTO LOCAL",
     "THE COCKPIT FOR LOCAL DEVELOPMENT",
     "EL CENTRO DE TU DESARROLLO LOCAL"
-  ],
-  [
-    "Seu ambiente local.",
-    "Your local environment.",
-    "Tu entorno local."
-  ],
-  [
-    "Finalmente em foco.",
-    "Finally in focus.",
-    "Por fin bajo control."
-  ],
-  [
-    "Clique em Iniciar e o projeto sobe. O LocalCodePilot reconhece seu projeto, de Node, PHP e Python a .NET, Ruby, Elixir e Zig, prepara o que falta (até a própria linguagem) e mostra endereço, portas e logs no mesmo lugar.",
-    "Click Start and your project is up. LocalCodePilot recognizes your project, from Node, PHP, and Python to .NET, Ruby, Elixir, and Zig, prepares what is missing (even the language itself), and shows the address, ports, and logs in one place.",
-    "Haz clic en Iniciar y el proyecto arranca. LocalCodePilot reconoce tu proyecto, de Node, PHP y Python a .NET, Ruby, Elixir y Zig, prepara lo que falta (incluso el propio lenguaje) y muestra dirección, puertos y registros en un solo lugar."
-  ],
-  [
-    "Open source · Alpha pública · Seu fluxo continua local",
-    "Open source · Public alpha · Your workflow stays local",
-    "Código abierto · Alpha pública · Tu flujo sigue siendo local"
-  ],
-  [
-    "Seu fluxo merece um copiloto.",
-    "Your workflow deserves a copilot.",
-    "Tu flujo merece un copiloto."
-  ],
-  [
-    "Abra o projeto. Entenda o que está rodando. Resolva o próximo passo sem perder o contexto.",
-    "Open the project. See what is running. Find the next step without losing context.",
-    "Abre el proyecto. Entiende qué está activo. Encuentra el siguiente paso sin perder el contexto."
-  ],
-  [
-    "De uma pasta esquecida",
-    "From a forgotten folder",
-    "De una carpeta olvidada"
-  ],
-  [
-    "ao próximo grande build.",
-    "to your next great build.",
-    "a tu próximo gran build."
-  ],
-  [
-    "O LocalCodePilot dá um ponto de partida claro para cada sessão de trabalho. Seus projetos ficam à vista, com o contexto que ajuda você a avançar.",
-    "LocalCodePilot gives each work session a clear starting point. Your projects stay in view, with the context to move forward.",
-    "LocalCodePilot da a cada sesión de trabajo un punto de partida claro. Tus proyectos están a la vista, con el contexto para avanzar."
-  ],
-  [
-    "Um lugar para ver",
-    "One place to see",
-    "Un lugar para ver"
-  ],
-  [
-    "o que está acontecendo.",
-    "what is happening.",
-    "qué está pasando."
-  ],
-  [
-    "Projetos, processos, portas e logs contam a mesma história. Com tudo ao alcance, fica mais fácil decidir o próximo comando.",
-    "Projects, processes, ports and logs tell the same story. With everything within reach, choosing the next command is easier.",
-    "Proyectos, procesos, puertos y registros cuentan la misma historia. Con todo a mano, es más fácil decidir el siguiente comando."
-  ],
-  [
-    "Projetos à vista",
-    "Projects in sight",
-    "Proyectos a la vista"
-  ],
-  [
-    "Encontre projetos nos diretórios que você escolhe e volte ao ponto em que parou.",
-    "Find projects in the directories you choose and pick up where you left off.",
-    "Encuentra proyectos en los directorios que elijas y retoma donde lo dejaste."
-  ],
-  [
-    "Execução com contexto",
-    "Run with context",
-    "Ejecuta con contexto"
-  ],
-  [
-    "Prepare o ambiente, inicie e interrompa serviços e acompanhe os logs no aplicativo.",
-    "Prepare your environment, start and stop services, and follow logs in the app.",
-    "Prepara tu entorno, inicia y detén servicios y consulta registros en la aplicación."
-  ],
-  [
-    "Portas sem adivinhação",
-    "Ports without guesswork",
-    "Puertos sin adivinar"
-  ],
-  [
-    "Veja o estado dos serviços, use portas alternativas e entenda o que precisa de atenção.",
-    "See service status, use alternative ports and understand what needs attention.",
-    "Consulta el estado de los servicios, usa puertos alternativos y descubre qué necesita atención."
-  ],
-  [
-    "Verifique novas versões e instale a atualização pelo aplicativo, com validação SHA-256.",
-    "Check for new versions and update from the app, with SHA-256 verification.",
-    "Busca nuevas versiones y actualiza desde la aplicación, con verificación SHA-256."
-  ],
-  [
-    "Ajuda no momento certo",
-    "Help at the right moment",
-    "Ayuda en el momento justo"
-  ],
-  [
-    "Consulte diagnósticos e orientações sem perder o contexto do projeto.",
-    "Consult diagnostics and guidance without losing your project's context.",
-    "Consulta diagnósticos y orientación sin perder el contexto del proyecto."
-  ],
-  [
-    "Seu próximo projeto",
-    "Your next project",
-    "Tu próximo proyecto"
-  ],
-  [
-    "começa com clareza.",
-    "starts with clarity.",
-    "empieza con claridad."
-  ],
-  [
-    "Escolha sua plataforma e experimente o copiloto do seu ambiente local. A alpha é aberta: use, explore e ajude a construir o que vem depois.",
-    "Choose your platform and try a copilot for your local environment. The alpha is open: use it, explore it and help shape what comes next.",
-    "Elige tu plataforma y prueba un copiloto para tu entorno local. La alpha es abierta: úsala, explórala y ayuda a construir lo que viene."
   ],
   [
     "Um site melhor, com a sua escolha.",
@@ -495,31 +270,6 @@
     "No siempre. Cuando falta el lenguaje, la tarjeta del proyecto muestra Preparar entorno, que lo instala con winget después de tu confirmación. La instalación se validó con Clojure, Haskell y Zig; para los demás lenguajes aún está en validación."
   ],
   [
-    "Novidade · 1.0.0-alpha.2",
-    "What’s new · 1.0.0-alpha.2",
-    "Novedad · 1.0.0-alpha.2"
-  ],
-  [
-    "Corrija os dados de conexão do banco pelo app e encontre a busca de Projetos.",
-    "Edit database connection settings in the app and find Projects search.",
-    "Cambia los datos de conexión a la base de datos desde la app y encuentra la búsqueda de Proyectos."
-  ],
-  [
-    "Mais clareza para encontrar projetos e conexões que precisam de atenção.",
-    "A clearer view of projects and connections needing attention.",
-    "Más claridad para encontrar proyectos y conexiones que necesitan atención."
-  ],
-  [
-    "Projetos reúne a lista e a busca; cada projeto tem sua própria página. Em Banco de dados, altere os dados de conexão usados pelo projeto, confira o arquivo antes de confirmar e veja o resultado do novo teste. A busca agora está visível, e Ambiente agrupa as conexões que precisam de atenção. A alteração não cria banco nem usuário no servidor.",
-    "Projects brings together the list and search, and each project has its own page. In Banco de dados (Database), edit the connection settings your project uses, check the file before confirming, and see the result of a new connection test. Search is now visible, and Ambiente (Environment) groups connections needing attention. The edit does not create a database or user on the server.",
-    "Projetos (Proyectos) reúne la lista y la búsqueda, y cada proyecto tiene su propia página. En Banco de dados (Base de datos), cambia los datos de conexión que usa tu proyecto, comprueba el archivo antes de confirmar y consulta el resultado de una nueva prueba. La búsqueda ahora es visible y Ambiente (Entorno) agrupa las conexiones que necesitan atención. El cambio no crea una base de datos ni un usuario en el servidor."
-  ],
-  [
-    "Ler as notas da versão",
-    "Read the release notes",
-    "Leer las notas de la versión"
-  ],
-  [
     "Sim. O LocalCodePilot executa operações de Compose com Docker ou Podman depois de mostrar o comando e pedir confirmação, e protege um projeto de mexer nos containers de outro. O motor precisa estar instalado; se estiver parado, o app oferece ligá-lo, com confirmação.",
     "Yes. LocalCodePilot runs Compose operations with Docker or Podman after showing the command and asking for confirmation, and keeps one project from touching another project's containers. The engine must be installed; if it is stopped, the app offers to turn it on, with confirmation.",
     "Sí. LocalCodePilot ejecuta operaciones de Compose con Docker o Podman después de mostrar el comando y pedir confirmación, y evita que un proyecto toque los contenedores de otro. El motor debe estar instalado; si está detenido, la app ofrece encenderlo, con confirmación."
@@ -563,11 +313,6 @@
     "Novo · 1.0.0-alpha.2 · 9 dez.",
     "New · 1.0.0-alpha.2 · Dec 9",
     "Nuevo · 1.0.0-alpha.2 · 9 dic."
-  ],
-  [
-    "Ver o que mudou",
-    "See what changed",
-    "Ver qué cambió"
   ],
   [
     "Captura real · 1.0.0-alpha.2",
@@ -623,5 +368,180 @@
     "Abrir a captura ampliada:",
     "Open the full-size screenshot:",
     "Abrir la captura ampliada:"
+  ],
+  [
+    "Seus projetos locais,",
+    "Your local projects,",
+    "Tus proyectos locales,"
+  ],
+  [
+    "prontos para continuar.",
+    "ready to pick up again.",
+    "listos para continuar."
+  ],
+  [
+    "Encontre seus projetos em uma lista e veja o estado, o motivo quando há um problema e a próxima ação. Clique em Iniciar: o LocalCodePilot prepara o que falta, sempre com confirmação, e mostra endereço, portas e logs no mesmo lugar.",
+    "Find your projects in one list and see each one’s status, the reason when something is wrong, and the next action. Click Iniciar (Start): LocalCodePilot prepares what is missing, always with your confirmation, and shows address, ports, and logs in one place.",
+    "Encuentra tus proyectos en una lista y consulta el estado, el motivo cuando hay un problema y la próxima acción. Haz clic en Iniciar: LocalCodePilot prepara lo que falta, siempre con tu confirmación, y muestra dirección, puertos y registros en un solo lugar."
+  ],
+  [
+    "1.0.0-alpha.2 · publicada em 9 de dezembro de 2026 · Open source",
+    "1.0.0-alpha.2 · released on December 9, 2026 · Open source",
+    "1.0.0-alpha.2 · publicada el 9 de diciembre de 2026 · Código abierto"
+  ],
+  [
+    "01 / COMO FUNCIONA",
+    "01 / HOW IT WORKS",
+    "01 / CÓMO FUNCIONA"
+  ],
+  [
+    "Inicie e acompanhe",
+    "Start and follow along",
+    "Inicia y sigue el resultado"
+  ],
+  [
+    "Use Iniciar e acompanhe o resultado pelo estado, pelo endereço do site e pelos logs.",
+    "Use Iniciar (Start) and follow the result through the status, the site address, and the logs.",
+    "Usa Iniciar y sigue el resultado por el estado, la dirección del sitio y los registros."
+  ],
+  [
+    "Encontre",
+    "Find",
+    "Encuentra"
+  ],
+  [
+    "O LocalCodePilot examina as pastas que você escolhe e mostra cada projeto com o tipo, o estado e a próxima ação.",
+    "LocalCodePilot scans the folders you choose and shows each project with its type, status, and next action.",
+    "LocalCodePilot revisa las carpetas que eliges y muestra cada proyecto con su tipo, su estado y la próxima acción."
+  ],
+  [
+    "Inicie",
+    "Start",
+    "Inicia"
+  ],
+  [
+    "Clique em Iniciar. Na primeira vez, o app mostra a pasta e o comando antes de executar; se faltar algo, a ação muda para Instalar dependências ou Preparar ambiente.",
+    "Click Iniciar (Start). The first time, the app shows the folder and the command before running it; if something is missing, the action becomes Instalar dependências (Install dependencies) or Preparar ambiente (Prepare environment).",
+    "Haz clic en Iniciar. La primera vez, la app muestra la carpeta y el comando antes de ejecutarlo; si falta algo, la acción cambia a Instalar dependências (Instalar dependencias) o Preparar ambiente (Preparar entorno)."
+  ],
+  [
+    "Acompanhe",
+    "Follow along",
+    "Sigue"
+  ],
+  [
+    "O estado passa a Rodando, o endereço aparece quando o site responde, e Ver logs mostra a saída do projeto. Se algo falhar, o motivo aparece por escrito.",
+    "The status changes to Rodando (Running), the address appears when the site responds, and Ver logs (View logs) shows the project’s output. If something fails, the reason is written out.",
+    "El estado cambia a Rodando (En ejecución), la dirección aparece cuando el sitio responde y Ver logs muestra la salida del proyecto. Si algo falla, el motivo aparece por escrito."
+  ],
+  [
+    "Mais de 15 linguagens",
+    "More than 15 languages",
+    "Más de 15 lenguajes"
+  ],
+  [
+    "Node, PHP, Python, .NET, Ruby, Elixir, Zig e outras. O app instala as dependências e, quando a linguagem falta, oferece instalá-la.",
+    "Node, PHP, Python, .NET, Ruby, Elixir, Zig, and more. The app installs dependencies and, when the language is missing, offers to install it.",
+    "Node, PHP, Python, .NET, Ruby, Elixir, Zig y otros. La app instala las dependencias y, cuando falta el lenguaje, ofrece instalarlo."
+  ],
+  [
+    "Banco de dados do projeto",
+    "The project’s database",
+    "La base de datos del proyecto"
+  ],
+  [
+    "Testa o login com os dados do próprio projeto. No Windows, prepara PostgreSQL, MySQL e MariaDB depois da sua confirmação.",
+    "It tests the login with the project’s own settings. On Windows, it prepares PostgreSQL, MySQL, and MariaDB after you confirm.",
+    "Prueba el inicio de sesión con los datos del propio proyecto. En Windows, prepara PostgreSQL, MySQL y MariaDB después de tu confirmación."
+  ],
+  [
+    "Docker e Podman",
+    "Docker and Podman",
+    "Docker y Podman"
+  ],
+  [
+    "Inicia ambientes Compose depois de mostrar o comando e liga o motor parado, com confirmação. Um projeto não mexe nos containers de outro.",
+    "It starts Compose environments after showing the command and turns on a stopped engine, with confirmation. One project never touches another project’s containers.",
+    "Inicia entornos Compose después de mostrar el comando y enciende el motor detenido, con confirmación. Un proyecto no toca los contenedores de otro."
+  ],
+  [
+    "Laravel",
+    "Laravel",
+    "Laravel"
+  ],
+  [
+    "Roda as migrations pendentes antes de iniciar, depois da sua confirmação, e nunca apaga o banco.",
+    "It runs pending migrations before starting, after you confirm, and never wipes the database.",
+    "Ejecuta las migraciones pendientes antes de iniciar, después de tu confirmación, y nunca borra la base de datos."
+  ],
+  [
+    "02 / O QUE JÁ FAZ",
+    "02 / WHAT IT ALREADY DOES",
+    "02 / LO QUE YA HACE"
+  ],
+  [
+    "O que o Iniciar",
+    "What Start",
+    "Lo que Iniciar"
+  ],
+  [
+    "já prepara para você.",
+    "already prepares for you.",
+    "ya prepara por ti."
+  ],
+  [
+    "Recursos da versão publicada. Toda ação que muda o seu computador pede confirmação antes.",
+    "Features of the published version. Every action that changes your computer asks for confirmation first.",
+    "Funciones de la versión publicada. Toda acción que cambia tu computadora pide confirmación antes."
+  ],
+  [
+    "Ver linguagens e limitações no GitHub",
+    "See languages and limitations on GitHub",
+    "Ver lenguajes y limitaciones en GitHub"
+  ],
+  [
+    "Novidade · 9 de dezembro de 2026",
+    "New · December 9, 2026",
+    "Novedad · 9 de diciembre de 2026"
+  ],
+  [
+    "Novidades da 1.0.0-alpha.2",
+    "What’s new in 1.0.0-alpha.2",
+    "Novedades de la 1.0.0-alpha.2"
+  ],
+  [
+    "Confira os dados de conexão usados pelo projeto no aplicativo e encontre projetos com a busca visível.",
+    "Review the connection settings your project uses in the app, and find projects with the now-visible search.",
+    "Revisa en la app los datos de conexión que usa el proyecto y encuentra proyectos con la búsqueda ahora visible."
+  ],
+  [
+    "Ver o que mudou",
+    "See what changed",
+    "Ver qué cambió"
+  ],
+  [
+    "Ler as notas da versão",
+    "Read the release notes",
+    "Leer las notas de la versión"
+  ],
+  [
+    "Baixe e confira",
+    "Download and verify",
+    "Descarga y verifica"
+  ],
+  [
+    "o arquivo.",
+    "the file.",
+    "el archivo."
+  ],
+  [
+    "Escolha sua plataforma, confira a versão e verifique o SHA-256 do arquivo baixado. No macOS, o DMG é experimental e esta versão não foi testada num Mac real.",
+    "Choose your platform, check the version, and verify the SHA-256 of the downloaded file. On macOS, the DMG is experimental and this version has not been tested on a real Mac.",
+    "Elige tu plataforma, revisa la versión y verifica el SHA-256 del archivo descargado. En macOS, el DMG es experimental y esta versión no se ha probado en un Mac real."
+  ],
+  [
+    "Dados de conexão pelo app e busca de Projetos visível.",
+    "Connection settings in the app and visible Projects search.",
+    "Datos de conexión desde la app y búsqueda de Proyectos visible."
   ]
 ]

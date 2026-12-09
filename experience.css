@@ -522,3 +522,21 @@ html[data-theme="dark"] .real-demo { border-color: #2c5566; box-shadow: 0 40px 9
   .real-demo .window-mark small, .real-demo .window-caption, .real-demo .window-controls { display: none; }
   .real-demo .terminal-footer { padding: 10px 13px; font-size: 9px; }
 }
+
+/* Release strip above the header: the newest version is the first thing on the page. */
+.release-strip { display: block; background: var(--night); color: #e8f4f6; border-bottom: 1px solid #1d3a48; }
+.release-strip:hover { background: var(--night-2); }
+.strip-inner { min-height: 44px; display: flex; align-items: center; gap: 18px; padding-block: 8px; font-size: 14px; line-height: 1.4; }
+.strip-tag { flex: none; display: inline-flex; align-items: center; gap: 9px; color: #7fdfeb; font: 600 11px 'IBM Plex Mono',monospace; letter-spacing: .1em; text-transform: uppercase; }
+.strip-dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 4px #7fdfeb26; }
+.strip-text { min-width: 0; }
+.strip-cta { flex: none; margin-left: auto; color: #fff; font: 600 12px 'IBM Plex Mono',monospace; border-bottom: 1px solid #7fdfeb; padding-bottom: 2px; }
+.release-strip:hover .strip-cta { color: #7fdfeb; }
+.release-strip:focus-visible { outline: 2px solid #7fdfeb; outline-offset: -4px; }
+html[data-theme="dark"] .release-strip { background: #0d2432; border-bottom-color: #2a5263; }
+html[data-theme="dark"] .release-strip:hover { background: #12303f; }
+@media (max-width: 700px) {
+  .strip-inner { flex-wrap: wrap; gap: 4px 12px; font-size: 13px; }
+  .strip-text { flex-basis: 100%; order: 2; }
+  .strip-cta { order: 1; }
+}

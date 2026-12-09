@@ -36,6 +36,20 @@ Search Console and submit `https://localcodepilot.com.br/sitemap.xml` after depl
 External community posts and backlink outreach must be performed separately;
 editing the website does not publish messages or create external backlinks.
 
+## Search engines and AI assistants
+
+- `build_locales.py` writes the JSON-LD of the three home pages (`WebSite`, `SoftwareApplication`
+  and a `FAQPage` built from the visible `<details>` of that language), so the structured data always
+  matches the text on the page. It also rewrites the block in `index.html`.
+- `build_content.py` adds `BlogPosting` (blog) or `TechArticle` (docs) JSON-LD to each guide, with
+  the first publication date from `PUBLISHED` and `dateModified`/sitemap `lastmod` from the last git
+  commit of the generated page (today when it has uncommitted changes).
+- Every page has `og:image` = `og-image.png` (1200×630: name, version and the real Projetos
+  screenshot). Regenerate it when the version or the screenshot changes.
+- `llms.txt` is a short factual summary with links for AI assistants. Update the version, date and
+  links at each release; describe only published features.
+- `robots.txt` allows every crawler, including AI crawlers.
+
 ## Current release
 
 The download links point to `1.0.0-alpha.2`. The main Windows button downloads the

@@ -6,17 +6,22 @@
   <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#eaf2f2">
-  <meta name="description" content="LocalCodePilot organiza projetos, processos, portas e logs do seu ambiente de desenvolvimento local. Conheça a ferramenta open source e baixe para Windows.">
-  <title>LocalCodePilot | Projetos, processos e portas no Windows</title>
+  <meta name="description" content="Organize projetos locais, inicie serviços compatíveis e encontre portas e logs em um aplicativo desktop. Alpha pública para Windows; macOS experimental.">
+  <title>LocalCodePilot | Inicie projetos locais e encontre portas e logs</title>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="LocalCodePilot">
   <meta property="og:url" content="https://localcodepilot.com.br/">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="LocalCodePilot | Projetos, processos e portas no Windows">
-  <meta property="og:description" content="LocalCodePilot organiza projetos, processos, portas e logs do seu ambiente de desenvolvimento local. Conheça a ferramenta open source e baixe para Windows.">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="LocalCodePilot | Projetos, processos e portas no Windows">
-  <meta name="twitter:description" content="LocalCodePilot organiza projetos, processos, portas e logs do seu ambiente de desenvolvimento local. Conheça a ferramenta open source e baixe para Windows.">
+  <meta property="og:title" content="LocalCodePilot | Inicie projetos locais e encontre portas e logs">
+  <meta property="og:description" content="Organize projetos locais, inicie serviços compatíveis e encontre portas e logs em um aplicativo desktop. Alpha pública para Windows; macOS experimental.">
+  <meta property="og:image" content="https://localcodepilot.com.br/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Tela Projetos do LocalCodePilot com projetos de exemplo, ao lado do nome e da versão 1.0.0-alpha.2.">
+  <meta name="twitter:image" content="https://localcodepilot.com.br/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LocalCodePilot | Inicie projetos locais e encontre portas e logs">
+  <meta name="twitter:description" content="Organize projetos locais, inicie serviços compatíveis e encontre portas e logs em um aplicativo desktop. Alpha pública para Windows; macOS experimental.">
   <link rel="canonical" href="https://localcodepilot.com.br/">
   <link rel="alternate" hreflang="pt-BR" href="https://localcodepilot.com.br/">
   <link rel="alternate" hreflang="en" href="https://localcodepilot.com.br/en/">
@@ -26,7 +31,7 @@
   <script src="theme.js"></script>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="experience.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LocalCodePilot","url":"https://localcodepilot.com.br/","applicationCategory":"DeveloperApplication","operatingSystem":"Windows 10, Windows 11, macOS (experimental)","softwareVersion":"1.0.0-alpha.2","downloadUrl":"https://github.com/cjulio1993/LocalCodePilot/releases/tag/v1.0.0-alpha.2","description":"Aplicativo open source para organizar projetos, processos, portas e logs no ambiente local.","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://localcodepilot.com.br/#website","name":"LocalCodePilot","url":"https://localcodepilot.com.br/","inLanguage":["pt-BR","en","es"]},{"@type":"SoftwareApplication","@id":"https://localcodepilot.com.br/#app","name":"LocalCodePilot","url":"https://localcodepilot.com.br/","inLanguage":"pt-BR","description":"Organize projetos locais, inicie serviços compatíveis e encontre portas e logs em um aplicativo desktop. Alpha pública para Windows; macOS experimental.","applicationCategory":"DeveloperApplication","operatingSystem":"Windows 10, Windows 11, macOS (experimental)","softwareVersion":"1.0.0-alpha.2","dateModified":"2026-12-09","downloadUrl":"https://github.com/cjulio1993/LocalCodePilot/releases/tag/v1.0.0-alpha.2","image":"https://localcodepilot.com.br/og-image.png","screenshot":"https://localcodepilot.com.br/demo/projetos.jpg","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"sameAs":["https://github.com/cjulio1993/LocalCodePilot"],"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}},{"@type":"FAQPage","@id":"https://localcodepilot.com.br/#perguntas","inLanguage":"pt-BR","mainEntity":[{"@type":"Question","name":"O LocalCodePilot é open-source?","acceptedAnswer":{"@type":"Answer","text":"Sim. O código está disponível no GitHub para consulta e contribuição. Consulte a licença do repositório para os termos de uso."}},{"@type":"Question","name":"Quais versões do Windows são compatíveis?","acceptedAnswer":{"@type":"Answer","text":"A alpha pública está disponível para Windows 10 e 11 x64. Um DMG universal experimental também está disponível para Macs Intel e Apple Silicon; Linux permanece fora desta publicação."}},{"@type":"Question","name":"Preciso ter a linguagem instalada?","acceptedAnswer":{"@type":"Answer","text":"Nem sempre. Quando falta a linguagem, o cartão do projeto mostra Preparar ambiente, que instala pelo winget depois da sua confirmação. A instalação foi validada com Clojure, Haskell e Zig; para as demais linguagens, ela ainda está em validação."}},{"@type":"Question","name":"O aplicativo executa containers Docker ou Podman?","acceptedAnswer":{"@type":"Answer","text":"Sim. O LocalCodePilot executa operações de Compose com Docker ou Podman depois de mostrar o comando e pedir confirmação, e protege um projeto de mexer nos containers de outro. O motor precisa estar instalado; se estiver parado, o app oferece ligá-lo, com confirmação."}},{"@type":"Question","name":"O LocalCodePilot prepara o banco de dados do projeto?","acceptedAnswer":{"@type":"Answer","text":"No Windows, sim: ao clicar em Iniciar, o app pode preparar PostgreSQL, MySQL ou MariaDB depois da sua confirmação, e o projeto só inicia depois que o banco aceita os dados de acesso dele. Um banco que já responde na porta do projeto só tem o login testado: nada é criado, alterado ou parado. No macOS e no Linux, o app testa a conexão, mas não prepara o servidor. O app não cria tabelas: as migrations continuam com você."}},{"@type":"Question","name":"E o SQL Server?","acceptedAnswer":{"@type":"Answer","text":"O login do projeto é testado. No Windows, com o Docker ou o Podman prontos, Iniciar pode criar um container do SQL Server 2022 Developer depois que você marcar que leu e aceita os termos de licença da Microsoft; o app nunca aceita por você. Esse preparo foi testado em Linux com Docker e ainda não foi testado de ponta a ponta no Windows."}},{"@type":"Question","name":"Posso acompanhar logs e processos locais?","acceptedAnswer":{"@type":"Answer","text":"Sim. A alpha permite iniciar e interromper serviços compatíveis, acompanhar logs e trabalhar com portas alternativas. A compatibilidade depende da tecnologia e dos requisitos do projeto."}}]}]}</script>
   <script src="navigation.js" defer></script>
   <script src="analytics.js" defer></script>
 </head>

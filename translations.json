@@ -1,8 +1,8 @@
 [
   [
-    "LocalCodePilot organiza projetos, processos, portas e logs do seu ambiente de desenvolvimento local. Conheça a ferramenta open source e baixe para Windows.",
-    "LocalCodePilot organizes projects, processes, ports and logs in your local development environment. Explore the open source tool and download it for Windows.",
-    "LocalCodePilot organiza proyectos, procesos, puertos y registros de tu entorno de desarrollo local. Descubre la herramienta de código abierto y descárgala para Windows."
+    "Organize projetos locais, inicie serviços compatíveis e encontre portas e logs em um aplicativo desktop. Alpha pública para Windows; macOS experimental.",
+    "Organize local projects, start supported services, and find ports and logs in one desktop app. Public alpha for Windows; experimental on macOS.",
+    "Organiza proyectos locales, inicia servicios compatibles y encuentra puertos y registros en una aplicación de escritorio. Alfa pública para Windows; macOS experimental."
   ],
   [
     "Pular para o conteúdo",
@@ -75,9 +75,9 @@
     "Preferencias de privacidad"
   ],
   [
-    "LocalCodePilot | Projetos, processos e portas no Windows",
-    "LocalCodePilot | Projects, processes and ports on Windows",
-    "LocalCodePilot | Proyectos, procesos y puertos en Windows"
+    "LocalCodePilot | Inicie projetos locais e encontre portas e logs",
+    "LocalCodePilot | Run local projects and find ports and logs",
+    "LocalCodePilot | Inicia proyectos locales y encuentra puertos y registros"
   ],
   [
     "GUIAS PRÁTICOS",
@@ -543,5 +543,10 @@
     "Dados de conexão pelo app e busca de Projetos visível.",
     "Connection settings in the app and visible Projects search.",
     "Datos de conexión desde la app y búsqueda de Proyectos visible."
+  ],
+  [
+    "Tela Projetos do LocalCodePilot com projetos de exemplo, ao lado do nome e da versão 1.0.0-alpha.2.",
+    "LocalCodePilot Projetos (Projects) screen, in the Portuguese interface, with sample projects, next to the name and version 1.0.0-alpha.2.",
+    "Pantalla Projetos (Proyectos) de LocalCodePilot, con la interfaz en portugués y proyectos de ejemplo, junto al nombre y la versión 1.0.0-alpha.2."
   ]
 ]

@@ -1,12 +1,40 @@
 """Build the bilingual documentation and sitemap: python build_content.py."""
 from pathlib import Path
 from html import escape
+import json
+import subprocess
 import xml.etree.ElementTree as ET
+from datetime import date
 
 ROOT = Path(__file__).resolve().parent
 DOMAIN = 'https://localcodepilot.com.br'
 REPO = 'https://github.com/cjulio1993/LocalCodePilot'
 RELEASE = REPO + '/releases/tag/v1.0.0-alpha.2'
+
+IMAGE = DOMAIN + '/og-image.png'
+# First publication of each page (pt path), from the git history of the generated files.
+PUBLISHED = {
+    'blog/localcodepilot-1-0-alpha-2/': '2026-12-09',
+    'blog/localcodepilot-1-0-alpha-1/': '2026-11-28',
+    'docs/primeiros-passos/': '2026-10-16',
+    'blog/porta-em-uso-windows/': '2026-10-16',
+    'blog/organizar-projetos-locais/': '2026-10-22',
+}
+
+
+def last_change(relative):
+    """Date of the last commit that changed a file; today when it has uncommitted changes."""
+    path = ROOT / relative
+    if not path.exists():
+        return date.today().isoformat()
+    dirty = subprocess.run(['git', 'status', '--porcelain', '--', relative], cwd=ROOT,
+                           capture_output=True, text=True).stdout.strip()
+    if dirty:
+        return date.today().isoformat()
+    stamp = subprocess.run(['git', 'log', '-1', '--format=%cs', '--', relative], cwd=ROOT,
+                           capture_output=True, text=True).stdout.strip()
+    return stamp or date.today().isoformat()
+
 
 GUIDES = [
     {
@@ -120,10 +148,23 @@ def build():
             cta = 'Baixar alpha para Windows' if lang == 'pt' else 'Download Windows alpha'
             alternates = ''.join(f'<link rel="alternate" hreflang="{locale}" href="{DOMAIN}/{guide[key][0]}">' for key, locale in [('pt', 'pt-BR'), ('en', 'en')])
             other = 'en' if lang == 'pt' else 'pt'
+            published = PUBLISHED[guide['pt'][0]]
+            modified = max(published, last_change(path + 'index.html'))
+            ld = json.dumps({
+                '@context': 'https://schema.org',
+                '@type': 'BlogPosting' if '/blog/' in '/' + path else 'TechArticle',
+                'headline': title, 'description': description, 'url': f'{DOMAIN}/{path}',
+                'inLanguage': 'pt-BR' if lang == 'pt' else 'en', 'image': IMAGE,
+                'datePublished': published, 'dateModified': modified,
+                'author': {'@type': 'Organization', 'name': 'LocalCodePilot', 'url': DOMAIN + '/'},
+                'publisher': {'@type': 'Organization', 'name': 'LocalCodePilot', 'url': DOMAIN + '/',
+                              'logo': {'@type': 'ImageObject', 'url': DOMAIN + '/icon.svg'}},
+                'isPartOf': {'@type': 'WebSite', '@id': DOMAIN + '/#website'},
+            }, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
             html = f'''<!doctype html>
 <html lang="{'pt-BR' if lang == 'pt' else 'en'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="base-uri 'none'; object-src 'none'; frame-src 'none'; form-action 'none'">
 <title>{escape(title)}</title><meta name="description" content="{escape(description, quote=True)}"><link rel="canonical" href="{DOMAIN}/{path}">{alternates}<link rel="alternate" hreflang="x-default" href="{DOMAIN}/{guide['en'][0]}">
-<meta property="og:type" content="article"><meta property="og:site_name" content="LocalCodePilot"><meta property="og:title" content="{escape(title, quote=True)}"><meta property="og:description" content="{escape(description, quote=True)}"><meta property="og:url" content="{DOMAIN}/{path}"><meta name="twitter:card" content="summary"><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/styles.css"></head>
+<meta property="og:type" content="article"><meta property="og:site_name" content="LocalCodePilot"><meta property="og:title" content="{escape(title, quote=True)}"><meta property="og:description" content="{escape(description, quote=True)}"><meta property="og:url" content="{DOMAIN}/{path}"><meta property="og:image" content="{IMAGE}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{IMAGE}"><script type="application/ld+json">{ld}</script><link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/styles.css"></head>
 <body><a class="skip" href="#conteudo">{'Pular para o conteúdo' if lang == 'pt' else 'Skip to content'}</a><header class="doc-header"><div class="wrap"><a href="{home}">LocalCodePilot / {back}</a><a href="/{guide[other][0]}" hreflang="{'en' if other == 'en' else 'pt-BR'}" lang="{'en' if other == 'en' else 'pt-BR'}">{'English' if other == 'en' else 'Português'}</a></div></header>
 <main id="conteudo" class="doc-page"><p class="section-kicker">LOCALCODEPILOT / {'GUIA PRÁTICO' if lang == 'pt' else 'PRACTICAL GUIDE'}</p><h1>{escape(title)}</h1>{guide['body_'+lang]}<a class="button primary" href="{home}#comecar">{cta}</a></main><footer class="doc-footer"><a href="{REPO}">GitHub · LocalCodePilot</a></footer></body></html>'''
             output = ROOT / path / 'index.html'
@@ -134,6 +175,7 @@ def build():
     for path in paths:
         entry = ET.SubElement(tree, 'url')
         ET.SubElement(entry, 'loc').text = DOMAIN + '/' + path
+        ET.SubElement(entry, 'lastmod').text = last_change(path + 'index.html')
     ET.indent(tree)
     ET.ElementTree(tree).write(ROOT / 'sitemap.xml', encoding='utf-8', xml_declaration=True)
     print(f'Built {len(GUIDES) * 2} guide pages and sitemap with {len(paths)} URLs')

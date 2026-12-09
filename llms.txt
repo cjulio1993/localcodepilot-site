@@ -1,6 +1,6 @@
 # LocalCodePilot
 
-> LocalCodePilot is an open-source desktop app (Rust, MIT license) that lists your local development projects, shows each one's status and next action, and starts supported projects. It shows the address, ports and logs of what runs, and asks for confirmation before running commands or preparing components such as databases or containers.
+> LocalCodePilot is an open-source desktop app (Rust, MIT license) that lists your local development projects, shows each one's status and next action, and starts supported projects. It shows the address, ports and logs of what runs. It asks for confirmation the first time it runs a project's command, and before preparing components such as a database, turning on Docker or Podman, or running Compose operations.
 
 - Current version: 1.0.0-alpha.2, released on 2026-12-09 (public alpha).
 - Platforms: Windows 10/11 x64 (installer and portable ZIP); universal macOS DMG (experimental, not yet tested on a real Mac); Linux has automated tests only, no package.

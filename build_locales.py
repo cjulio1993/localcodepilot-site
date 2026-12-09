@@ -39,7 +39,7 @@ for language, column in [('en', 1), ('es', 2)]:
     output = output.replace('<html lang="pt-BR">', f'<html lang="{language}">')
     output = output.replace('rel="canonical" href="https://localcodepilot.com.br/"',
                             f'rel="canonical" href="https://localcodepilot.com.br/{language}/"')
-    for asset in ['styles.css', 'experience.css', 'theme.js', 'demo.js', 'navigation.js', 'analytics.js', 'icon.svg', 'logo.svg', 'windows.svg', 'macos.svg', 'linux.svg']:
+    for asset in ['styles.css', 'experience.css', 'theme.js', 'navigation.js', 'analytics.js', 'icon.svg', 'logo.svg', 'windows.svg', 'macos.svg', 'linux.svg']:
         output = output.replace(f'"{asset}"', f'"../{asset}"')
     # Hero screenshots live in /demo/, shared by the three languages.
     output = output.replace('"demo/', '"../demo/')

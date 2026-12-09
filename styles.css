@@ -99,3 +99,8 @@ h1 em{color:#9cabc1}
 .doc-header{padding:25px 0;border-bottom:1px solid #253043}.doc-header .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.doc-header a,.doc-page a,.doc-footer a{color:#a1eddc;text-underline-offset:4px}.doc-page{max-width:860px;padding:64px 24px 80px;margin:auto}.doc-page h1{font-size:clamp(34px,5vw,56px);line-height:1.15;letter-spacing:-.04em;margin:20px 0 28px}.doc-page h2{font-size:28px;margin:44px 0 18px}.doc-page h3{font-size:21px;margin:28px 0 16px}.doc-page p,.doc-page li{color:#b8c7d9;line-height:1.85;margin-bottom:16px}.doc-page ol,.doc-page ul{padding-left:26px}.doc-page pre{padding:20px;background:#121c2a;border:1px solid #253043;border-radius:8px;overflow:auto;margin:20px 0}.doc-page code{font-size:.9em}.doc-page .note{padding:20px;border-left:3px solid #7de2d1;background:#101722}.doc-page .button{margin-top:16px}.doc-footer{border-top:1px solid #253043;padding:26px 24px;text-align:center;color:#a8b7ca}
 @media(max-width:700px){.guide-grid{grid-template-columns:1fr}.doc-page{padding-top:36px}.hero h1{font-size:40px}.faq summary{font-size:16px}.diagnostic-band{flex-direction:column;align-items:flex-start}.diagnostic-chips{width:100%}}
 @media(max-width:700px){.privacy-banner{bottom:8px;left:8px;right:8px;display:block;padding:18px}.privacy-actions{margin-top:14px}.privacy-actions button{flex:1}}
+
+/* Novidades page */
+.doc-page .news-date { margin: -6px 0 10px; color: #8fa3b8; font: 600 12px 'IBM Plex Mono',monospace; letter-spacing: .04em; }
+.doc-page .news-links { margin-top: 6px; }
+.doc-page .note h2 { margin-top: 0; }

@@ -352,3 +352,7 @@ html[data-theme="dark"] .stage-note span:first-child { color: #eaf6fb; }
 .release-link-secondary:hover { background: var(--night); border-color: var(--night); color: #fff; }
 html[data-theme="dark"] .release-link-secondary { border-color: #376271; color: #b2cbd1; }
 @media (max-width: 700px) { .release-actions { width: 100%; } .release-actions .release-link { justify-content: space-between; } }
+
+/* Decorations (the hero grid reaches 44px past its box) must not widen the page on phones and
+   tablets. clip, unlike hidden, creates no scroll container, so nothing else changes. */
+main#conteudo { overflow-x: clip; }

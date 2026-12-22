@@ -185,14 +185,14 @@
     "PRÓXIMAMENTE"
   ],
   [
-    "Versão 1.0.0-alpha.2, publicada em 9 de dezembro de 2026 · Windows x64 e macOS universal experimental. Os arquivos não têm assinatura digital: antes de abrir, compare o SHA-256 do arquivo baixado com o publicado em SHA256SUMS.txt. Só se forem iguais, abra o arquivo; se o Windows avisar, clique em Mais informações e depois em Executar assim mesmo.",
-    "Version 1.0.0-alpha.2, released on December 9, 2026 · Windows x64 and experimental universal macOS. The files are not digitally signed: before opening, compare the SHA-256 of the downloaded file with the one published in SHA256SUMS.txt. Only if they match, open the file; if Windows warns you, click More info and then Run anyway.",
-    "Versión 1.0.0-alpha.2, publicada el 9 de diciembre de 2026 · Windows x64 y macOS universal experimental. Los archivos no tienen firma digital: antes de abrirlos, compara el SHA-256 del archivo descargado con el publicado en SHA256SUMS.txt. Solo si coinciden, abre el archivo; si Windows te avisa, haz clic en Más información y luego en Ejecutar de todas formas."
+    "Versão 1.0.0-alpha.3, publicada em 22 de dezembro de 2026 · Windows x64 e macOS universal experimental. Os arquivos não têm assinatura digital: antes de abrir, compare o SHA-256 do arquivo baixado com o publicado em SHA256SUMS.txt. Só se forem iguais, abra o arquivo; se o Windows avisar, clique em Mais informações e depois em Executar assim mesmo.",
+    "Version 1.0.0-alpha.3, released on December 22, 2026 · Windows x64 and experimental universal macOS. The files are not digitally signed: before opening, compare the SHA-256 of the downloaded file with the one published in SHA256SUMS.txt. Only if they match, open the file; if Windows warns you, click More info and then Run anyway.",
+    "Versión 1.0.0-alpha.3, publicada el 22 de diciembre de 2026 · Windows x64 y macOS universal experimental. Los archivos no tienen firma digital: antes de abrirlos, compara el SHA-256 del archivo descargado con el publicado en SHA256SUMS.txt. Solo si coinciden, abre el archivo; si Windows te avisa, haz clic en Más información y luego en Ejecutar de todas formas."
   ],
   [
-    "Já usa a 1.0.0-alpha.1? Use Atualizar agora no app.",
-    "Already using 1.0.0-alpha.1? Use Atualizar agora (Update now) in the app.",
-    "¿Ya usas 1.0.0-alpha.1? Usa Atualizar agora (Actualizar ahora) en la app."
+    "Já usa uma versão anterior? Use Atualizar agora no app.",
+    "Already using an earlier version? Use Atualizar agora (Update now) in the app.",
+    "¿Ya usas una versión anterior? Usa Atualizar agora (Actualizar ahora) en la app."
   ],
   [
     "Baixar DMG experimental · Intel e Apple Silicon",
@@ -300,9 +300,9 @@
     "CAPTURAS REALES"
   ],
   [
-    "O que mudou na 1.0.0-alpha.2",
-    "What changed in 1.0.0-alpha.2",
-    "Qué cambió en 1.0.0-alpha.2"
+    "O que mudou na 1.0.0-alpha.3",
+    "What changed in 1.0.0-alpha.3",
+    "Qué cambió en 1.0.0-alpha.3"
   ],
   [
     "Dados de conexão pelo app, busca visível e conexões que precisam de atenção.",
@@ -310,9 +310,9 @@
     "Datos de conexión desde la app, búsqueda visible y conexiones que necesitan atención."
   ],
   [
-    "Novo · 1.0.0-alpha.2 · 9 dez.",
-    "New · 1.0.0-alpha.2 · Dec 9",
-    "Nuevo · 1.0.0-alpha.2 · 9 dic."
+    "Novo · 1.0.0-alpha.3 · 22 dez.",
+    "New · 1.0.0-alpha.3 · Dec 22",
+    "Nuevo · 1.0.0-alpha.3 · 22 dic."
   ],
   [
     "Captura real · 1.0.0-alpha.2",
@@ -385,9 +385,9 @@
     "Encuentra tus proyectos en una lista y consulta el estado, el motivo cuando hay un problema y la próxima acción. Al iniciar, sigue el estado, la dirección, los puertos y los registros."
   ],
   [
-    "1.0.0-alpha.2 · publicada em 9 de dezembro de 2026 · Open source",
-    "1.0.0-alpha.2 · released on December 9, 2026 · Open source",
-    "1.0.0-alpha.2 · publicada el 9 de diciembre de 2026 · Código abierto"
+    "1.0.0-alpha.3 · publicada em 22 de dezembro de 2026 · Open source",
+    "1.0.0-alpha.3 · released on December 22, 2026 · Open source",
+    "1.0.0-alpha.3 · publicada el 22 de diciembre de 2026 · Código abierto"
   ],
   [
     "01 / COMO FUNCIONA",
@@ -500,19 +500,19 @@
     "Ver lenguajes y limitaciones en GitHub"
   ],
   [
-    "Novidade · 9 de dezembro de 2026",
-    "New · December 9, 2026",
-    "Novedad · 9 de diciembre de 2026"
+    "Novidade · 22 de dezembro de 2026",
+    "New · December 22, 2026",
+    "Novedad · 22 de diciembre de 2026"
   ],
   [
-    "Novidades da 1.0.0-alpha.2",
-    "What’s new in 1.0.0-alpha.2",
-    "Novedades de la 1.0.0-alpha.2"
+    "Novidades da 1.0.0-alpha.3",
+    "What’s new in 1.0.0-alpha.3",
+    "Novedades de la 1.0.0-alpha.3"
   ],
   [
-    "Confira os dados de conexão usados pelo projeto no aplicativo e encontre projetos com a busca visível.",
-    "Review the connection settings your project uses in the app, and find projects with the now-visible search.",
-    "Revisa en la app los datos de conexión que usa el proyecto y encuentra proyectos con la búsqueda ahora visible."
+    "Com sua confirmação, o app pode criar uma senha para projetos Laravel com PostgreSQL e DB_PASSWORD vazio, quando consegue alterar o .env com segurança. Em uma medição com projetos rodando, também usou menos CPU.",
+    "After you confirm, the app can create a password for Laravel projects with PostgreSQL and an empty DB_PASSWORD, when it can change .env safely. In a measurement with projects running, it also used less CPU.",
+    "Con tu confirmación, la app puede crear una contraseña para proyectos Laravel con PostgreSQL y DB_PASSWORD vacío, cuando puede modificar el .env con seguridad. En una medición con proyectos en ejecución, también usó menos CPU."
   ],
   [
     "Ver o que mudou",

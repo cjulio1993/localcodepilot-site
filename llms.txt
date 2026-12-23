@@ -6,7 +6,7 @@
 - Platforms: Windows 10/11 x64 (installer and portable ZIP); universal macOS DMG (experimental, not yet tested on a real Mac); Linux has automated tests only, no package.
 - The interface is in Portuguese. This site is in Portuguese, English and Spanish.
 - Files are not code-signed: compare the SHA-256 with SHA256SUMS.txt before opening.
-- Last reviewed: 2026-12-09. Only features of published releases are described here.
+- Last reviewed: 2026-12-23. Only features of published releases are described here.
 
 ## Product
 

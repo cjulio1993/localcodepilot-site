@@ -135,9 +135,9 @@
     "PRÓXIMAMENTE"
   ],
   [
-    "Versão 1.0.0-rc.1, candidata à 1.0, publicada em 23 de dezembro de 2026 · Windows x64; o DMG experimental para macOS é o da 1.0.0-beta.1. O app e o instalador não têm assinatura de código: antes de abrir, compare o SHA-256 do arquivo baixado com o publicado em SHA256SUMS.txt. Só se forem iguais, abra o arquivo; se o Windows avisar, clique em Mais informações e depois em Executar assim mesmo.",
-    "Version 1.0.0-rc.1, a 1.0 release candidate, released on December 23, 2026 · Windows x64; the experimental macOS DMG is the 1.0.0-beta.1 one. The app and the installer are not code-signed: before opening, compare the SHA-256 of the downloaded file with the one published in SHA256SUMS.txt. Only if they match, open the file; if Windows warns you, click More info and then Run anyway.",
-    "Versión 1.0.0-rc.1, candidata a la 1.0, publicada el 23 de diciembre de 2026 · Windows x64; el DMG experimental para macOS es el de la 1.0.0-beta.1. La app y el instalador no tienen firma de código: antes de abrirlos, compara el SHA-256 del archivo descargado con el publicado en SHA256SUMS.txt. Solo si coinciden, abre el archivo; si Windows te avisa, haz clic en Más información y luego en Ejecutar de todas formas."
+    "Versão 1.0.0-rc.2, candidata à 1.0, publicada em 23 de dezembro de 2026 · Windows x64; o DMG experimental para macOS é o da 1.0.0-beta.1. O app e o instalador não têm assinatura de código: antes de abrir, compare o SHA-256 do arquivo baixado com o publicado em SHA256SUMS.txt. Só se forem iguais, abra o arquivo; se o Windows avisar, clique em Mais informações e depois em Executar assim mesmo.",
+    "Version 1.0.0-rc.2, a 1.0 release candidate, released on December 23, 2026 · Windows x64; the experimental macOS DMG is the 1.0.0-beta.1 one. The app and the installer are not code-signed: before opening, compare the SHA-256 of the downloaded file with the one published in SHA256SUMS.txt. Only if they match, open the file; if Windows warns you, click More info and then Run anyway.",
+    "Versión 1.0.0-rc.2, candidata a la 1.0, publicada el 23 de diciembre de 2026 · Windows x64; el DMG experimental para macOS es el de la 1.0.0-beta.1. La app y el instalador no tienen firma de código: antes de abrirlos, compara el SHA-256 del archivo descargado con el publicado en SHA256SUMS.txt. Solo si coinciden, abre el archivo; si Windows te avisa, haz clic en Más información y luego en Ejecutar de todas formas."
   ],
   [
     "Já usa uma versão anterior? Use Atualizar agora no app.",
@@ -240,9 +240,9 @@
     "Se prueba el inicio de sesión del proyecto. En Windows, con Docker o Podman listos, Iniciar puede crear un contenedor de SQL Server 2022 Developer después de que marques que leíste y aceptas los términos de licencia de Microsoft; la app nunca los acepta por ti. Esta preparación se probó en Linux con Docker y aún no se probó de extremo a extremo en Windows."
   ],
   [
-    "Novo · 1.0.0-rc.1 · 23 dez.",
-    "New · 1.0.0-rc.1 · Dec 23",
-    "Nuevo · 1.0.0-rc.1 · 23 dic."
+    "Novo · 1.0.0-rc.2 · 23 dez.",
+    "New · 1.0.0-rc.2 · Dec 23",
+    "Nuevo · 1.0.0-rc.2 · 23 dic."
   ],
   [
     "Abrir a captura ampliada:",
@@ -380,9 +380,9 @@
     "Elige tu plataforma, revisa la versión y verifica el SHA-256 del archivo descargado. En macOS, el DMG es experimental y esta versión no se ha probado en un Mac real."
   ],
   [
-    "Iniciar instala as dependências que faltam, o preparo do banco pode ser cancelado e pastas desconectadas continuam configuradas.",
-    "Start installs missing dependencies, database setup can be canceled, and disconnected folders stay configured.",
-    "Iniciar instala las dependencias que faltan, la preparación de la base de datos se puede cancelar y las carpetas desconectadas siguen configuradas."
+    "Lista de Projetos mais rápida com muitos projetos, abertura sem espera e registro de lentidão para o suporte.",
+    "A faster Projects list with many projects, an opening without waiting, and a slowness log for support.",
+    "Lista de Proyectos más rápida con muchos proyectos, apertura sin espera y registro de lentitud para el soporte."
   ],
   [
     "Tela Projetos do LocalCodePilot com projetos de exemplo, ao lado do nome e da versão 1.0.0-alpha.2.",
@@ -415,9 +415,9 @@
     "Descargar LocalCodePilot"
   ],
   [
-    "1.0.0-rc.1 · Windows 10 e 11 · macOS experimental · Open source",
-    "1.0.0-rc.1 · Windows 10 and 11 · experimental on macOS · Open source",
-    "1.0.0-rc.1 · Windows 10 y 11 · macOS experimental · Código abierto"
+    "1.0.0-rc.2 · Windows 10 e 11 · macOS experimental · Open source",
+    "1.0.0-rc.2 · Windows 10 and 11 · experimental on macOS · Open source",
+    "1.0.0-rc.2 · Windows 10 y 11 · macOS experimental · Código abierto"
   ],
   [
     "Captura real · 1.0.0-beta.1",

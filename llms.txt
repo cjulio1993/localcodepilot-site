@@ -2,7 +2,7 @@
 
 > LocalCodePilot is an open-source desktop app (Rust, MIT license) that lists your local development projects, shows each one's status and next action, and starts supported projects. It shows the address, ports and logs of what runs. It asks for confirmation the first time it runs a project's command, and before preparing components such as a database, turning on Docker or Podman, or running Compose operations.
 
-- Current version: 1.0.0-rc.1, released on 2026-12-23 (1.0 release candidate for Windows).
+- Current version: 1.0.0-rc.2, released on 2026-12-23 (1.0 release candidate for Windows).
 - Platforms: Windows 10/11 x64 (installer and portable ZIP); universal macOS DMG (experimental, not yet tested on a real Mac); Linux has automated tests only, no package.
 - The interface is in Portuguese. This site is in Portuguese, English and Spanish.
 - Files are not code-signed: compare the SHA-256 with SHA256SUMS.txt before opening.
@@ -13,9 +13,9 @@
 - [Home (Portuguese)](https://localcodepilot.com.br/): what the app does, real screenshots, FAQ and downloads
 - [Home (English)](https://localcodepilot.com.br/en/)
 - [Home (Spanish)](https://localcodepilot.com.br/es/)
-- [What changed in 1.0.0-rc.1](https://localcodepilot.com.br/en/blog/localcodepilot-1-0-rc-1/)
+- [What changed in 1.0.0-rc.2](https://localcodepilot.com.br/en/blog/localcodepilot-1-0-rc-2/)
 - [What's new, all versions](https://localcodepilot.com.br/en/whats-new/)
-- [Release notes 1.0.0-rc.1](https://github.com/cjulio1993/LocalCodePilot/releases/tag/v1.0.0-rc.1): downloads, checksums and limitations
+- [Release notes 1.0.0-rc.2](https://github.com/cjulio1993/LocalCodePilot/releases/tag/v1.0.0-rc.2): downloads, checksums and limitations
 
 ## Guides
 

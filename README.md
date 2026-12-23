@@ -52,8 +52,8 @@ editing the website does not publish messages or create external backlinks.
 
 ## Current release
 
-The download links point to `1.0.0-alpha.2`. The main Windows button downloads the
-installer (`LocalCodePilotSetup-1.0.0-alpha.2-windows-x64.exe`; up to alpha 8 it was
+The download links point to `1.0.0-alpha.3`. The main Windows button downloads the
+installer (`LocalCodePilotSetup-1.0.0-alpha.3-windows-x64.exe`; up to alpha 8 it was
 named `LocalCodePilot-<version>-windows-x64-setup.exe`); the portable ZIP and
 `SHA256SUMS.txt` are linked under the download cards. The files are not digitally
 signed in this release, so the download section asks visitors to compare the SHA-256
@@ -67,7 +67,7 @@ confirmation, a new connection test and "Desfazer a alteração"; it creates no 
 or user, and never writes a password to a Git-tracked file). Projects search has a
 magnifying glass and a visible border (Ctrl+F / Cmd+F, Esc clears), and Ambiente groups
 connections needing attention. The home "Novidade" area keeps one sentence about the
-Projects list for first-time visitors. The blog post `blog/localcodepilot-1-0-alpha-2/`
+Projects list for first-time visitors. The blog post `blog/localcodepilot-1-0-alpha-3/`
 (PT and EN) describes only what is in the published release; the 1.0.0-alpha.1 post stays
 online. The hero and the "Veja o aplicativo" section show real 1.0.0-alpha.2 screenshots
 (`demo/projetos`, `demo/pagina-do-projeto`, `demo/dados-de-conexao`, each with a `-m` crop for
@@ -77,7 +77,7 @@ Container commands are shown before confirmation. Docker or Podman must be insta
 when the engine is stopped, the app offers to turn it on, with confirmation.
 ## Platform downloads
 
-Windows cards link to the official 1.0.0-alpha.2 installer; the portable ZIP is a secondary link. The standalone
+Windows cards link to the official 1.0.0-alpha.3 installer; the portable ZIP is a secondary link. The standalone
 EXE is an update asset, not advertised as an installer. The macOS card links to
 the experimental universal DMG for Intel and Apple Silicon. Linux remains
 informational. Platform icons are local SVG assets shared across all languages.

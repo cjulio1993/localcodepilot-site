@@ -1,8 +1,8 @@
 [
   [
-    "Organize projetos locais, inicie serviços compatíveis e encontre portas e logs em um aplicativo desktop. Alpha pública para Windows; macOS experimental.",
-    "Organize local projects, start supported services, and find ports and logs in one desktop app. Public alpha for Windows; experimental on macOS.",
-    "Organiza proyectos locales, inicia servicios compatibles y encuentra puertos y registros en una aplicación de escritorio. Alfa pública para Windows; macOS experimental."
+    "Organize projetos locais, inicie serviços compatíveis e encontre portas e logs em um aplicativo desktop. Beta pública para Windows; macOS experimental.",
+    "Organize local projects, start supported services, and find ports and logs in one desktop app. Public beta for Windows; experimental on macOS.",
+    "Organiza proyectos locales, inicia servicios compatibles y encuentra puertos y registros en una aplicación de escritorio. Beta pública para Windows; macOS experimental."
   ],
   [
     "Pular para o conteúdo",
@@ -95,9 +95,9 @@
     "Primeros pasos en Windows"
   ],
   [
-    "Baixe a alpha, confira o SHA-256 e prepare seu primeiro projeto local.",
-    "Download the alpha, verify its SHA-256 and prepare your first local project.",
-    "Descarga la alpha, verifica su SHA-256 y prepara tu primer proyecto local."
+    "Baixe a beta, confira o SHA-256 e prepare seu primeiro projeto local.",
+    "Download the beta, verify its SHA-256 and prepare your first local project.",
+    "Descarga la beta, verifica su SHA-256 y prepara tu primer proyecto local."
   ],
   [
     "Porta 3000 em uso no Windows?",
@@ -130,9 +130,9 @@
     "¿Qué versiones de Windows son compatibles?"
   ],
   [
-    "A alpha pública está disponível para Windows 10 e 11 x64. Um DMG universal experimental também está disponível para Macs Intel e Apple Silicon; Linux permanece fora desta publicação.",
-    "The public alpha is available for Windows 10 and 11 x64. An experimental universal DMG is also available for Intel and Apple Silicon Macs; Linux is not included in this release.",
-    "La alpha pública está disponible para Windows 10 y 11 x64. También hay un DMG universal experimental para Mac Intel y Apple Silicon; Linux no forma parte de esta versión."
+    "A beta pública está disponível para Windows 10 e 11 x64. Um DMG universal experimental também está disponível para Macs Intel e Apple Silicon; Linux permanece fora desta publicação.",
+    "The public beta is available for Windows 10 and 11 x64. An experimental universal DMG is also available for Intel and Apple Silicon Macs; Linux is not included in this release.",
+    "La beta pública está disponible para Windows 10 y 11 x64. También hay un DMG universal experimental para Mac Intel y Apple Silicon; Linux no forma parte de esta versión."
   ],
   [
     "O aplicativo executa containers Docker ou Podman?",
@@ -145,9 +145,9 @@
     "¿Puedo consultar registros y procesos locales?"
   ],
   [
-    "Sim. A alpha permite iniciar e interromper serviços compatíveis, acompanhar logs e trabalhar com portas alternativas. A compatibilidade depende da tecnologia e dos requisitos do projeto.",
-    "Yes. The alpha can start and stop supported services, follow logs and work with alternative ports. Compatibility depends on the project technology and requirements.",
-    "Sí. La alpha permite iniciar y detener servicios compatibles, consultar registros y trabajar con puertos alternativos. La compatibilidad depende de la tecnología y los requisitos del proyecto."
+    "Sim. A beta permite iniciar e interromper serviços compatíveis, acompanhar logs e trabalhar com portas alternativas. A compatibilidade depende da tecnologia e dos requisitos do projeto.",
+    "Yes. The beta can start and stop supported services, follow logs and work with alternative ports. Compatibility depends on the project technology and requirements.",
+    "Sí. La beta permite iniciar y detener servicios compatibles, consultar registros y trabajar con puertos alternativos. La compatibilidad depende de la tecnología y los requisitos del proyecto."
   ],
   [
     "Construa o LocalCodePilot com a comunidade",
@@ -185,9 +185,9 @@
     "PRÓXIMAMENTE"
   ],
   [
-    "Versão 1.0.0-alpha.3, publicada em 22 de dezembro de 2026 · Windows x64 e macOS universal experimental. Os arquivos não têm assinatura digital: antes de abrir, compare o SHA-256 do arquivo baixado com o publicado em SHA256SUMS.txt. Só se forem iguais, abra o arquivo; se o Windows avisar, clique em Mais informações e depois em Executar assim mesmo.",
-    "Version 1.0.0-alpha.3, released on December 22, 2026 · Windows x64 and experimental universal macOS. The files are not digitally signed: before opening, compare the SHA-256 of the downloaded file with the one published in SHA256SUMS.txt. Only if they match, open the file; if Windows warns you, click More info and then Run anyway.",
-    "Versión 1.0.0-alpha.3, publicada el 22 de diciembre de 2026 · Windows x64 y macOS universal experimental. Los archivos no tienen firma digital: antes de abrirlos, compara el SHA-256 del archivo descargado con el publicado en SHA256SUMS.txt. Solo si coinciden, abre el archivo; si Windows te avisa, haz clic en Más información y luego en Ejecutar de todas formas."
+    "Versão 1.0.0-beta.1, publicada em 23 de dezembro de 2026 · Windows x64 e macOS universal experimental. O app e o instalador não têm assinatura de código: antes de abrir, compare o SHA-256 do arquivo baixado com o publicado em SHA256SUMS.txt. Só se forem iguais, abra o arquivo; se o Windows avisar, clique em Mais informações e depois em Executar assim mesmo.",
+    "Version 1.0.0-beta.1, released on December 23, 2026 · Windows x64 and experimental universal macOS. The app and the installer are not code-signed: before opening, compare the SHA-256 of the downloaded file with the one published in SHA256SUMS.txt. Only if they match, open the file; if Windows warns you, click More info and then Run anyway.",
+    "Versión 1.0.0-beta.1, publicada el 23 de diciembre de 2026 · Windows x64 y macOS universal experimental. La app y el instalador no tienen firma de código: antes de abrirlos, compara el SHA-256 del archivo descargado con el publicado en SHA256SUMS.txt. Solo si coinciden, abre el archivo; si Windows te avisa, haz clic en Más información y luego en Ejecutar de todas formas."
   ],
   [
     "Já usa uma versão anterior? Use Atualizar agora no app.",
@@ -280,9 +280,9 @@
     "¿LocalCodePilot prepara la base de datos del proyecto?"
   ],
   [
-    "No Windows, sim: ao clicar em Iniciar, o app pode preparar PostgreSQL, MySQL ou MariaDB depois da sua confirmação, e o projeto só inicia depois que o banco aceita os dados de acesso dele. Um banco que já responde na porta do projeto só tem o login testado: nada é criado, alterado ou parado. No macOS e no Linux, o app testa a conexão, mas não prepara o servidor. O app não cria tabelas: as migrations continuam com você.",
-    "On Windows, yes: when you click Start, the app can prepare PostgreSQL, MySQL or MariaDB after you confirm, and the project only starts once the database accepts its credentials. A database that already answers on the project's port only has its login tested: nothing is created, changed or stopped. On macOS and Linux, the app tests the connection but does not prepare the server. The app does not create tables: migrations are still up to you.",
-    "En Windows, sí: al hacer clic en Iniciar, la app puede preparar PostgreSQL, MySQL o MariaDB después de tu confirmación, y el proyecto solo inicia cuando la base de datos acepta sus datos de acceso. Una base de datos que ya responde en el puerto del proyecto solo tiene su inicio de sesión probado: no se crea, cambia ni detiene nada. En macOS y Linux, la app prueba la conexión, pero no prepara el servidor. La app no crea tablas: las migraciones siguen a tu cargo."
+    "No Windows, sim: ao clicar em Iniciar, o app pode preparar PostgreSQL, MySQL ou MariaDB depois da sua confirmação, e o projeto só inicia depois que o banco aceita os dados de acesso dele. Um banco que já responde na porta do projeto só tem o login testado: nada é criado, alterado ou parado. No macOS e no Linux, Iniciar também pode preparar o MySQL (macOS 15+ e Linux x86_64), o MariaDB (Linux x86_64) e o PostgreSQL em container, após confirmação. O app não cria tabelas: as migrations continuam com você.",
+    "On Windows, yes: when you click Start, the app can prepare PostgreSQL, MySQL or MariaDB after you confirm, and the project only starts once the database accepts its credentials. A database that already answers on the project's port only has its login tested: nothing is created, changed or stopped. On macOS and Linux, Start can also prepare MySQL (macOS 15+ and Linux x86_64), MariaDB (Linux x86_64), and PostgreSQL in a container, after you confirm. The app does not create tables: migrations are still up to you.",
+    "En Windows, sí: al hacer clic en Iniciar, la app puede preparar PostgreSQL, MySQL o MariaDB después de tu confirmación, y el proyecto solo inicia cuando la base de datos acepta sus datos de acceso. Una base de datos que ya responde en el puerto del proyecto solo tiene su inicio de sesión probado: no se crea, cambia ni detiene nada. En macOS y Linux, Iniciar también puede preparar MySQL (macOS 15+ y Linux x86_64), MariaDB (Linux x86_64) y PostgreSQL en contenedor, tras tu confirmación. La app no crea tablas: las migraciones siguen a tu cargo."
   ],
   [
     "E o SQL Server?",
@@ -300,19 +300,19 @@
     "CAPTURAS REALES"
   ],
   [
-    "O que mudou na 1.0.0-alpha.3",
-    "What changed in 1.0.0-alpha.3",
-    "Qué cambió en 1.0.0-alpha.3"
+    "O que mudou na 1.0.0-beta.1",
+    "What changed in 1.0.0-beta.1",
+    "Qué cambió en 1.0.0-beta.1"
   ],
   [
-    "Dados de conexão pelo app, busca visível e conexões que precisam de atenção.",
-    "Connection settings in the app, visible search, and connections needing attention.",
-    "Datos de conexión desde la app, búsqueda visible y conexiones que necesitan atención."
+    "Banco por DATABASE_URL, motor de containers sem falso alarme e telas alinhadas.",
+    "Databases from DATABASE_URL, a container engine without false alarms, and aligned screens.",
+    "Bases de datos por DATABASE_URL, motor de contenedores sin falsas alarmas y pantallas alineadas."
   ],
   [
-    "Novo · 1.0.0-alpha.3 · 22 dez.",
-    "New · 1.0.0-alpha.3 · Dec 22",
-    "Nuevo · 1.0.0-alpha.3 · 22 dic."
+    "Novo · 1.0.0-beta.1 · 23 dez.",
+    "New · 1.0.0-beta.1 · Dec 23",
+    "Nuevo · 1.0.0-beta.1 · 23 dic."
   ],
   [
     "Captura real · 1.0.0-alpha.2",
@@ -385,9 +385,9 @@
     "Encuentra tus proyectos en una lista y consulta el estado, el motivo cuando hay un problema y la próxima acción. Al iniciar, sigue el estado, la dirección, los puertos y los registros."
   ],
   [
-    "1.0.0-alpha.3 · publicada em 22 de dezembro de 2026 · Open source",
-    "1.0.0-alpha.3 · released on December 22, 2026 · Open source",
-    "1.0.0-alpha.3 · publicada el 22 de diciembre de 2026 · Código abierto"
+    "1.0.0-beta.1 · publicada em 23 de dezembro de 2026 · Open source",
+    "1.0.0-beta.1 · released on December 23, 2026 · Open source",
+    "1.0.0-beta.1 · publicada el 23 de diciembre de 2026 · Código abierto"
   ],
   [
     "01 / COMO FUNCIONA",
@@ -500,19 +500,19 @@
     "Ver lenguajes y limitaciones en GitHub"
   ],
   [
-    "Novidade · 22 de dezembro de 2026",
-    "New · December 22, 2026",
-    "Novedad · 22 de diciembre de 2026"
+    "Novidade · 23 de dezembro de 2026",
+    "New · December 23, 2026",
+    "Novedad · 23 de diciembre de 2026"
   ],
   [
-    "Novidades da 1.0.0-alpha.3",
-    "What’s new in 1.0.0-alpha.3",
-    "Novedades de la 1.0.0-alpha.3"
+    "Novidades da 1.0.0-beta.1",
+    "What’s new in 1.0.0-beta.1",
+    "Novedades de la 1.0.0-beta.1"
   ],
   [
-    "Com sua confirmação, o app pode criar uma senha para projetos Laravel com PostgreSQL e DB_PASSWORD vazio, quando consegue alterar o .env com segurança. Em uma medição com projetos rodando, também usou menos CPU.",
-    "After you confirm, the app can create a password for Laravel projects with PostgreSQL and an empty DB_PASSWORD, when it can change .env safely. In a measurement with projects running, it also used less CPU.",
-    "Con tu confirmación, la app puede crear una contraseña para proyectos Laravel con PostgreSQL y DB_PASSWORD vacío, cuando puede modificar el .env con seguridad. En una medición con proyectos en ejecución, también usó menos CPU."
+    "Primeira beta. Projetos que configuram o banco por DATABASE_URL (Prisma, Symfony, Rails) ou pelos nomes de bibliotecas Node passam a iniciar com o banco conferido, e o Docker e o Podman mostram Iniciando até o app confirmar que o motor ligou.",
+    "First beta. Projects that configure their database with DATABASE_URL (Prisma, Symfony, Rails) or with Node library names now start with the database checked, and Docker and Podman show Iniciando (Starting) until the app confirms the engine is up.",
+    "Primera beta. Los proyectos que configuran la base de datos con DATABASE_URL (Prisma, Symfony, Rails) o con los nombres de bibliotecas de Node ahora inician con la base de datos comprobada, y Docker y Podman muestran Iniciando hasta que la app confirma que el motor arrancó."
   ],
   [
     "Ver o que mudou",
@@ -540,9 +540,9 @@
     "Elige tu plataforma, revisa la versión y verifica el SHA-256 del archivo descargado. En macOS, el DMG es experimental y esta versión no se ha probado en un Mac real."
   ],
   [
-    "Dados de conexão pelo app e busca de Projetos visível.",
-    "Connection settings in the app and visible Projects search.",
-    "Datos de conexión desde la app y búsqueda de Proyectos visible."
+    "Banco por DATABASE_URL, Docker e Podman sem falso alarme e telas alinhadas.",
+    "Databases from DATABASE_URL, Docker and Podman without false alarms, and aligned screens.",
+    "Bases de datos por DATABASE_URL, Docker y Podman sin falsas alarmas y pantallas alineadas."
   ],
   [
     "Tela Projetos do LocalCodePilot com projetos de exemplo, ao lado do nome e da versão 1.0.0-alpha.2.",

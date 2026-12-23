@@ -40,11 +40,6 @@
     "Ver en GitHub"
   ],
   [
-    "Baixar para Windows",
-    "Download for Windows",
-    "Descargar para Windows"
-  ],
-  [
     "Veja como funciona",
     "See how it works",
     "Mira cómo funciona"
@@ -58,11 +53,6 @@
     "Notas da versão",
     "Release notes",
     "Notas de la versión"
-  ],
-  [
-    "Ferramentas para quem desenvolve.",
-    "Tools for developers.",
-    "Herramientas para desarrolladores."
   ],
   [
     "Privacidade",
@@ -80,34 +70,14 @@
     "LocalCodePilot | Inicia proyectos locales y encuentra puertos y registros"
   ],
   [
-    "GUIAS PRÁTICOS",
-    "PRACTICAL GUIDES",
-    "GUÍAS PRÁCTICAS"
-  ],
-  [
-    "Resolva problemas do seu ambiente local",
-    "Solve local development problems",
-    "Resuelve problemas de tu entorno local"
-  ],
-  [
     "Primeiros passos no Windows",
     "Getting started on Windows",
     "Primeros pasos en Windows"
   ],
   [
-    "Baixe a beta, confira o SHA-256 e prepare seu primeiro projeto local.",
-    "Download the beta, verify its SHA-256 and prepare your first local project.",
-    "Descarga la beta, verifica su SHA-256 y prepara tu primer proyecto local."
-  ],
-  [
     "Porta 3000 em uso no Windows?",
     "Port 3000 already in use on Windows?",
     "¿El puerto 3000 está en uso en Windows?"
-  ],
-  [
-    "Identifique o processo responsável e escolha entre liberar a porta ou usar outra.",
-    "Identify the process and choose whether to free the port or use another one.",
-    "Identifica el proceso y elige entre liberar el puerto o usar otro."
   ],
   [
     "Perguntas frequentes",
@@ -148,26 +118,6 @@
     "Sim. A beta permite iniciar e interromper serviços compatíveis, acompanhar logs e trabalhar com portas alternativas. A compatibilidade depende da tecnologia e dos requisitos do projeto.",
     "Yes. The beta can start and stop supported services, follow logs and work with alternative ports. Compatibility depends on the project technology and requirements.",
     "Sí. La beta permite iniciar y detener servicios compatibles, consultar registros y trabajar con puertos alternativos. La compatibilidad depende de la tecnología y los requisitos del proyecto."
-  ],
-  [
-    "Construa o LocalCodePilot com a comunidade",
-    "Build LocalCodePilot with the community",
-    "Construye LocalCodePilot con la comunidad"
-  ],
-  [
-    "Encontrou um problema ou tem uma ideia? Consulte as issues e participe do desenvolvimento no GitHub.",
-    "Found a problem or have an idea? Browse the issues and join development on GitHub.",
-    "¿Encontraste un problema o tienes una idea? Consulta las issues y participa en el desarrollo en GitHub."
-  ],
-  [
-    "Dê uma estrela no GitHub",
-    "Star on GitHub",
-    "Dale una estrella en GitHub"
-  ],
-  [
-    "Veja as issues e contribua",
-    "Browse issues and contribute",
-    "Consulta las issues y contribuye"
   ],
   [
     "Baixar instalador · Windows 10/11 x64",
@@ -240,11 +190,6 @@
     "Cómo organizar proyectos locales sin perder contexto"
   ],
   [
-    "Monte um fluxo simples para encontrar projetos, conferir processos e retomar o trabalho com clareza.",
-    "Build a simple workflow to find projects, check processes and return to work with clarity.",
-    "Crea un flujo simple para encontrar proyectos, revisar procesos y retomar el trabajo con claridad."
-  ],
-  [
     "Tema",
     "Theme",
     "Tema"
@@ -295,99 +240,14 @@
     "Se prueba el inicio de sesión del proyecto. En Windows, con Docker o Podman listos, Iniciar puede crear un contenedor de SQL Server 2022 Developer después de que marques que leíste y aceptas los términos de licencia de Microsoft; la app nunca los acepta por ti. Esta preparación se probó en Linux con Docker y aún no se probó de extremo a extremo en Windows."
   ],
   [
-    "CAPTURAS REAIS",
-    "REAL SCREENSHOTS",
-    "CAPTURAS REALES"
-  ],
-  [
-    "O que mudou na 1.0.0-beta.1",
-    "What changed in 1.0.0-beta.1",
-    "Qué cambió en 1.0.0-beta.1"
-  ],
-  [
-    "Banco por DATABASE_URL, motor de containers sem falso alarme e telas alinhadas.",
-    "Databases from DATABASE_URL, a container engine without false alarms, and aligned screens.",
-    "Bases de datos por DATABASE_URL, motor de contenedores sin falsas alarmas y pantallas alineadas."
-  ],
-  [
     "Novo · 1.0.0-beta.1 · 23 dez.",
     "New · 1.0.0-beta.1 · Dec 23",
     "Nuevo · 1.0.0-beta.1 · 23 dic."
   ],
   [
-    "Captura real · 1.0.0-alpha.2",
-    "Real screenshot · 1.0.0-alpha.2",
-    "Captura real · 1.0.0-alpha.2"
-  ],
-  [
-    "Encontre seus projetos e veja o estado de cada um.",
-    "Find your projects and see each one’s status.",
-    "Encuentra tus proyectos y consulta el estado de cada uno."
-  ],
-  [
-    "Capturas da versão 1.0.0-alpha.2 com projetos de exemplo.",
-    "Screenshots of version 1.0.0-alpha.2 show the Portuguese interface with sample projects.",
-    "Las capturas de la versión 1.0.0-alpha.2 muestran la interfaz en portugués con proyectos de ejemplo."
-  ],
-  [
-    "Veja o aplicativo",
-    "See the app",
-    "Conoce la aplicación"
-  ],
-  [
-    "Encontre um projeto, entenda seu estado e acesse a próxima ação.",
-    "Find a project, understand its status, and see what to do next.",
-    "Encuentra un proyecto, entiende su estado y ve qué hacer después."
-  ],
-  [
-    "Abra um projeto para ver o estado, o endereço, o que roda e as ações disponíveis.",
-    "Open a project to see its status, address, what runs, and available actions.",
-    "Abre un proyecto para ver su estado, la dirección, lo que se ejecuta y las acciones disponibles."
-  ],
-  [
-    "Veja como o aplicativo confirma uma alteração nos dados de conexão do projeto.",
-    "See how the app confirms a change to the project’s connection details.",
-    "Mira cómo la aplicación confirma un cambio en los datos de conexión del proyecto."
-  ],
-  [
-    "Tela Projetos do LocalCodePilot com cinco projetos de exemplo: loja-exemplo Rodando, com site respondendo em localhost:4321; três projetos Parados, um com dependências de Node.js faltando e outro com o banco de dados parado; e relatorios-exemplo Com problema, com Ver logs.",
-    "LocalCodePilot Projetos (Projects) screen with five sample projects: loja-exemplo Rodando (Running), with the site responding at localhost:4321; three Parado (Stopped) projects, one missing Node.js dependencies and one with its database stopped; and relatorios-exemplo Com problema (Has a problem), with Ver logs (View logs).",
-    "Pantalla Projetos (Proyectos) de LocalCodePilot con cinco proyectos de ejemplo: loja-exemplo Rodando (En ejecución), con el sitio respondiendo en localhost:4321; tres proyectos Parado (Detenido), uno con dependencias de Node.js faltantes y otro con la base de datos detenida; y relatorios-exemplo Com problema (Con problema), con Ver logs."
-  ],
-  [
-    "Página do projeto loja-exemplo: Rodando, site respondendo em localhost:4321, com Abrir site, Ver logs, Parar o projeto e Abrir no VS Code; abaixo, O que roda, Banco de dados, Logs e Detalhes técnicos.",
-    "Project page for loja-exemplo: Rodando (Running), site responding at localhost:4321, with Abrir site (Open site), Ver logs (View logs), Parar o projeto (Stop the project) and Abrir no VS Code; below, What runs, Database, Logs and Technical details.",
-    "Página del proyecto loja-exemplo: Rodando (En ejecución), sitio respondiendo en localhost:4321, con Abrir site (Abrir sitio), Ver logs, Parar o projeto (Detener el proyecto) y Abrir no VS Code; debajo, Lo que se ejecuta, Base de datos, Logs y Detalles técnicos."
-  ],
-  [
-    "Janela Alterar a conexão do banco? do projeto pedidos-exemplo, com Nome do banco, Usuário e Nova senha em branco, e o aviso de que o LocalCodePilot vai alterar DB_USERNAME em .env, guardar uma cópia da configuração anterior e testar a conexão novamente.",
-    "Alterar a conexão do banco? (Change the database connection?) window for pedidos-exemplo, with database name, user and an empty new password, and the notice that LocalCodePilot will change DB_USERNAME in .env, keep a copy of the previous settings and test the connection again.",
-    "Ventana Alterar a conexão do banco? (¿Cambiar la conexión de la base de datos?) de pedidos-exemplo, con nombre de la base de datos, usuario y nueva contraseña vacía, y el aviso de que LocalCodePilot cambiará DB_USERNAME en .env, guardará una copia de la configuración anterior y volverá a probar la conexión."
-  ],
-  [
     "Abrir a captura ampliada:",
     "Open the full-size screenshot:",
     "Abrir la captura ampliada:"
-  ],
-  [
-    "Seus projetos locais,",
-    "Your local projects,",
-    "Tus proyectos locales,"
-  ],
-  [
-    "prontos para continuar.",
-    "ready to pick up again.",
-    "listos para continuar."
-  ],
-  [
-    "Encontre seus projetos em uma lista e veja o estado, o motivo quando há um problema e a próxima ação. Ao iniciar, acompanhe o estado, o endereço, as portas e os logs.",
-    "Find your projects in one list and see each one’s status, the reason when something is wrong, and the next action. Once a project starts, follow its status, address, ports, and logs.",
-    "Encuentra tus proyectos en una lista y consulta el estado, el motivo cuando hay un problema y la próxima acción. Al iniciar, sigue el estado, la dirección, los puertos y los registros."
-  ],
-  [
-    "1.0.0-beta.1 · publicada em 23 de dezembro de 2026 · Open source",
-    "1.0.0-beta.1 · released on December 23, 2026 · Open source",
-    "1.0.0-beta.1 · publicada el 23 de diciembre de 2026 · Código abierto"
   ],
   [
     "01 / COMO FUNCIONA",
@@ -500,29 +360,9 @@
     "Ver lenguajes y limitaciones en GitHub"
   ],
   [
-    "Novidade · 23 de dezembro de 2026",
-    "New · December 23, 2026",
-    "Novedad · 23 de diciembre de 2026"
-  ],
-  [
-    "Novidades da 1.0.0-beta.1",
-    "What’s new in 1.0.0-beta.1",
-    "Novedades de la 1.0.0-beta.1"
-  ],
-  [
-    "Primeira beta. Projetos que configuram o banco por DATABASE_URL (Prisma, Symfony, Rails) ou pelos nomes de bibliotecas Node passam a iniciar com o banco conferido, e o Docker e o Podman mostram Iniciando até o app confirmar que o motor ligou.",
-    "First beta. Projects that configure their database with DATABASE_URL (Prisma, Symfony, Rails) or with Node library names now start with the database checked, and Docker and Podman show Iniciando (Starting) until the app confirms the engine is up.",
-    "Primera beta. Los proyectos que configuran la base de datos con DATABASE_URL (Prisma, Symfony, Rails) o con los nombres de bibliotecas de Node ahora inician con la base de datos comprobada, y Docker y Podman muestran Iniciando hasta que la app confirma que el motor arrancó."
-  ],
-  [
     "Ver o que mudou",
     "See what changed",
     "Ver qué cambió"
-  ],
-  [
-    "Ler as notas da versão",
-    "Read the release notes",
-    "Leer las notas de la versión"
   ],
   [
     "Baixe e confira",
@@ -550,8 +390,198 @@
     "Pantalla Projetos (Proyectos) de LocalCodePilot, con la interfaz en portugués y proyectos de ejemplo, junto al nombre y la versión 1.0.0-alpha.2."
   ],
   [
-    "Ver todas as versões",
-    "View all versions",
-    "Ver todas las versiones"
+    "Novidades",
+    "What's new",
+    "Novedades"
+  ],
+  [
+    "Abra seu projeto local.",
+    "Open your local project.",
+    "Abre tu proyecto local."
+  ],
+  [
+    "Inicie em um só lugar.",
+    "Start it in one place.",
+    "Inícialo en un solo lugar."
+  ],
+  [
+    "Veja em palavras o que precisa de atenção em cada projeto. Ao clicar em Iniciar, o LocalCodePilot prepara o que falta, como dependências e banco de dados, depois da sua confirmação, e mostra o endereço e os logs.",
+    "See in words what needs attention in each project. When you click Iniciar (Start), LocalCodePilot prepares what is missing, such as dependencies and the database, after you confirm, and shows the address and the logs.",
+    "Mira en palabras lo que necesita atención en cada proyecto. Al hacer clic en Iniciar, LocalCodePilot prepara lo que falta, como dependencias y base de datos, después de tu confirmación, y muestra la dirección y los registros."
+  ],
+  [
+    "Baixar LocalCodePilot",
+    "Download LocalCodePilot",
+    "Descargar LocalCodePilot"
+  ],
+  [
+    "1.0.0-beta.1 · Windows 10 e 11 · macOS experimental · Open source",
+    "1.0.0-beta.1 · Windows 10 and 11 · experimental on macOS · Open source",
+    "1.0.0-beta.1 · Windows 10 y 11 · macOS experimental · Código abierto"
+  ],
+  [
+    "Captura real · 1.0.0-beta.1",
+    "Real screenshot · 1.0.0-beta.1",
+    "Captura real · 1.0.0-beta.1"
+  ],
+  [
+    "Página do projeto painel-exemplo, um projeto Laravel de exemplo: Rodando, com o site respondendo em 127.0.0.1:8000 e as ações Abrir site, Ver logs, Parar o projeto e Abrir no VS Code; abaixo, o Frontend e o Servidor Laravel rodando, e o PostgreSQL com Banco de dados conectado.",
+    "Page of painel-exemplo, a sample Laravel project: Rodando (running), with the site responding at 127.0.0.1:8000 and the actions Abrir site, Ver logs, Parar o projeto and Abrir no VS Code; below, the Frontend and the Laravel server running, and PostgreSQL with Banco de dados conectado (database connected).",
+    "Página del proyecto painel-exemplo, un proyecto Laravel de ejemplo: Rodando (en ejecución), con el sitio respondiendo en 127.0.0.1:8000 y las acciones Abrir site, Ver logs, Parar o projeto y Abrir no VS Code; abajo, el Frontend y el servidor Laravel en ejecución, y PostgreSQL con Banco de dados conectado (base de datos conectada)."
+  ],
+  [
+    "Um projeto Laravel com PostgreSQL, rodando.",
+    "A Laravel project with PostgreSQL, running.",
+    "Un proyecto Laravel con PostgreSQL, en ejecución."
+  ],
+  [
+    "Captura da versão 1.0.0-beta.1 com um projeto de exemplo.",
+    "Screenshot of version 1.0.0-beta.1 with a sample project. The app interface is in Portuguese.",
+    "Captura de la versión 1.0.0-beta.1 con un proyecto de ejemplo. La interfaz de la aplicación está en portugués."
+  ],
+  [
+    "DO PARADO AO RODANDO",
+    "FROM STOPPED TO RUNNING",
+    "DE DETENIDO A EN EJECUCIÓN"
+  ],
+  [
+    "Um clique em Iniciar, com você no controle",
+    "One click on Iniciar, with you in control",
+    "Un clic en Iniciar, contigo al mando"
+  ],
+  [
+    "O mesmo projeto de exemplo, na beta publicada: o app mostra o que vai fazer, prepara o banco depois da sua confirmação e mostra cada etapa até o site responder.",
+    "The same sample project, in the published beta: the app shows what it will do, prepares the database after you confirm, and shows each step until the site responds.",
+    "El mismo proyecto de ejemplo, en la beta publicada: la aplicación muestra lo que hará, prepara la base de datos después de tu confirmación y muestra cada paso hasta que el sitio responde."
+  ],
+  [
+    "Tela Projetos com três projetos de exemplo, todos Parados: api-exemplo (Python), loja-exemplo (JavaScript) e painel-exemplo (Laravel), este com o motivo O banco de dados deste projeto não está rodando. Cada linha tem Iniciar e Detalhes.",
+    "Projects screen with three sample projects, all Parado (stopped): api-exemplo (Python), loja-exemplo (JavaScript) and painel-exemplo (Laravel), the last one with the reason that its database is not running. Each row has Iniciar and Detalhes.",
+    "Pantalla Proyectos con tres proyectos de ejemplo, todos Parado (detenidos): api-exemplo (Python), loja-exemplo (JavaScript) y painel-exemplo (Laravel), este con el motivo de que su base de datos no está en ejecución. Cada fila tiene Iniciar y Detalhes."
+  ],
+  [
+    "1. Parado: o projeto aparece na lista com Iniciar.",
+    "1. Parado (stopped): the project shows up in the list with Iniciar.",
+    "1. Parado (detenido): el proyecto aparece en la lista con Iniciar."
+  ],
+  [
+    "Janela Iniciar este projeto? do painel-exemplo, com a pasta e o comando de cada serviço: Frontend, npm run dev, e Servidor Laravel, php artisan serve; botões Cancelar e Iniciar.",
+    "Start this project? window for painel-exemplo, with the folder and command of each service: Frontend, npm run dev, and Laravel server, php artisan serve; Cancel and Start buttons.",
+    "Ventana ¿Iniciar este proyecto? de painel-exemplo, con la carpeta y el comando de cada servicio: Frontend, npm run dev, y servidor Laravel, php artisan serve; botones Cancelar e Iniciar."
+  ],
+  [
+    "2. Iniciar: na primeira vez, o app mostra a pasta e o comando de cada serviço.",
+    "2. Iniciar (start): the first time, the app shows the folder and command of each service.",
+    "2. Iniciar: la primera vez, la aplicación muestra la carpeta y el comando de cada servicio."
+  ],
+  [
+    "Janela Preparar banco de dados para este projeto?: o LocalCodePilot vai baixar o PostgreSQL (65 MB) e criar o banco painel e o usuário painel, com conexões só deste computador; botões Agora não e Preparar e iniciar.",
+    "Prepare a database for this project? window: LocalCodePilot will download PostgreSQL (65 MB) and create the painel database and the painel user, accepting connections only from this computer; Not now and Prepare and start buttons.",
+    "Ventana ¿Preparar base de datos para este proyecto?: LocalCodePilot descargará PostgreSQL (65 MB) y creará la base painel y el usuario painel, con conexiones solo desde este equipo; botones Ahora no y Preparar e iniciar."
+  ],
+  [
+    "3. Banco de dados: o app diz o que vai baixar e criar, e só segue com a sua confirmação.",
+    "3. Database: the app says what it will download and create, and only continues after you confirm.",
+    "3. Base de datos: la aplicación dice lo que descargará y creará, y solo continúa con tu confirmación."
+  ],
+  [
+    "Página do painel-exemplo em Iniciando, com a etapa Baixando PostgreSQL: 84% (54 de 65 MB).",
+    "painel-exemplo page in Iniciando (starting), with the step Downloading PostgreSQL: 84% (54 of 65 MB).",
+    "Página de painel-exemplo en Iniciando, con el paso Descargando PostgreSQL: 84% (54 de 65 MB)."
+  ],
+  [
+    "4. Iniciando: cada etapa aparece por escrito, até o projeto ficar Rodando, como na captura do topo.",
+    "4. Iniciando (starting): each step is shown in words until the project is Rodando (running), as in the screenshot at the top.",
+    "4. Iniciando: cada paso aparece por escrito hasta que el proyecto queda Rodando (en ejecución), como en la captura de arriba."
+  ],
+  [
+    "PROJETOS RECONHECIDOS",
+    "RECOGNIZED PROJECTS",
+    "PROYECTOS RECONOCIDOS"
+  ],
+  [
+    "Linguagens e projetos que o Iniciar reconhece",
+    "Languages and projects Iniciar recognizes",
+    "Lenguajes y proyectos que Iniciar reconoce"
+  ],
+  [
+    "Node.js e JavaScript",
+    "Node.js and JavaScript",
+    "Node.js y JavaScript"
+  ],
+  [
+    "PHP e Laravel",
+    "PHP and Laravel",
+    "PHP y Laravel"
+  ],
+  [
+    "Python, Flask e Django",
+    "Python, Flask and Django",
+    "Python, Flask y Django"
+  ],
+  [
+    "Java e Kotlin",
+    "Java and Kotlin",
+    "Java y Kotlin"
+  ],
+  [
+    "Ruby e Rails",
+    "Ruby and Rails",
+    "Ruby y Rails"
+  ],
+  [
+    "Dart e Flutter",
+    "Dart and Flutter",
+    "Dart y Flutter"
+  ],
+  [
+    "Elixir e Phoenix",
+    "Elixir and Phoenix",
+    "Elixir y Phoenix"
+  ],
+  [
+    "Perl, Lua, R e Julia",
+    "Perl, Lua, R and Julia",
+    "Perl, Lua, R y Julia"
+  ],
+  [
+    "C e C++",
+    "C and C++",
+    "C y C++"
+  ],
+  [
+    "Sites HTML",
+    "HTML sites",
+    "Sitios HTML"
+  ],
+  [
+    "Docker, Podman e Compose",
+    "Docker, Podman and Compose",
+    "Docker, Podman y Compose"
+  ],
+  [
+    "Seu projeto não está na lista?",
+    "Is your project not on the list?",
+    "¿Tu proyecto no está en la lista?"
+  ],
+  [
+    "Consulte os formatos compatíveis",
+    "See the supported formats",
+    "Consulta los formatos compatibles"
+  ],
+  [
+    "LocalCodePilot é um produto da SonarByte Labs.",
+    "LocalCodePilot is a SonarByte Labs product.",
+    "LocalCodePilot es un producto de SonarByte Labs."
+  ],
+  [
+    "Links do rodapé",
+    "Footer links",
+    "Enlaces del pie de página"
+  ],
+  [
+    "Relatar um problema ↗",
+    "Report a problem ↗",
+    "Informar un problema ↗"
   ]
 ]

@@ -356,3 +356,16 @@ html[data-theme="dark"] .release-link-secondary { border-color: #376271; color: 
 /* Decorations (the hero grid reaches 44px past its box) must not widen the page on phones and
    tablets. clip, unlike hidden, creates no scroll container, so nothing else changes. */
 main#conteudo { overflow-x: clip; }
+
+/* Recognized stacks and the footer links (commercial home, 2026-12-23). */
+.stacks { padding-block: 90px 40px; }
+.stacks h2 { margin-bottom: 26px; }
+.stack-list { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; margin: 0; padding: 0; }
+.stack-list li { border: 1px solid currentColor; border-color: color-mix(in srgb, currentColor 28%, transparent); padding: 8px 14px; font: 500 14px/1.3 'IBM Plex Mono', monospace; }
+.stacks-more { margin: 26px 0 0; font-size: 16px; }
+.stacks-more .text-link { margin-top: 0; margin-left: 6px; }
+.site-footer .footer-inner { flex-wrap: wrap; }
+.footer-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; width: 100%; padding-top: 18px; border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent); font-size: 13px; }
+.footer-links a { margin-left: 0; }
+.footer-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 700px) { .stacks { padding-block: 64px 24px; } .footer-links { gap: 10px 16px; } }

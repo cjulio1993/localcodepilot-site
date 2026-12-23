@@ -22,8 +22,8 @@ def structured_data(page, url, language):
         {'@type': 'SoftwareApplication', '@id': 'https://localcodepilot.com.br/#app', 'name': 'LocalCodePilot',
          'url': url, 'inLanguage': language, 'description': description,
          'applicationCategory': 'DeveloperApplication', 'operatingSystem': 'Windows 10, Windows 11, macOS (experimental)',
-         'softwareVersion': '1.0.0-beta.1', 'dateModified': '2026-12-23',
-         'downloadUrl': 'https://github.com/cjulio1993/LocalCodePilot/releases/tag/v1.0.0-beta.1',
+         'softwareVersion': '1.0.0-rc.1', 'dateModified': '2026-12-23',
+         'downloadUrl': 'https://github.com/cjulio1993/LocalCodePilot/releases/tag/v1.0.0-rc.1',
          'image': 'https://localcodepilot.com.br/og-image.png',
          'screenshot': 'https://localcodepilot.com.br/demo/projetos.jpg',
          'license': 'https://opensource.org/licenses/MIT', 'isAccessibleForFree': True,
@@ -96,14 +96,14 @@ for language, column in [('en', 1), ('es', 2)]:
         output = output.replace('href="novidades/"', 'href="whats-new/"')
         output = output.replace('href="blog/porta-em-uso-windows/"', 'href="blog/port-already-in-use-windows/"')
         output = output.replace('href="blog/organizar-projetos-locais/"', 'href="blog/organize-local-projects/"')
-        output = output.replace('href="blog/localcodepilot-1-0-beta-1/"', 'href="blog/localcodepilot-1-0-beta-1/"')
+        output = output.replace('href="blog/localcodepilot-1-0-rc-1/"', 'href="blog/localcodepilot-1-0-rc-1/"')
     else:
         output = output.replace('href="docs/primeiros-passos/"', 'href="../en/docs/getting-started/"')
         output = output.replace('href="novidades/"', 'href="../en/whats-new/"')
         output = output.replace('Ver todas las versiones <span', 'Ver todas las versiones (en inglés) <span')
         output = output.replace('href="blog/porta-em-uso-windows/"', 'href="../en/blog/port-already-in-use-windows/"')
         output = output.replace('href="blog/organizar-projetos-locais/"', 'href="../en/blog/organize-local-projects/"')
-        output = output.replace('href="blog/localcodepilot-1-0-beta-1/"', 'href="../en/blog/localcodepilot-1-0-beta-1/"')
+        output = output.replace('href="blog/localcodepilot-1-0-rc-1/"', 'href="../en/blog/localcodepilot-1-0-rc-1/"')
         output = output.replace('Primeros pasos en Windows</a>', 'Primeros pasos en Windows (en inglés)</a>')
         output = output.replace('¿El puerto 3000 está en uso en Windows?</a>', '¿El puerto 3000 está en uso en Windows? (en inglés)</a>')
         output = output.replace('Cómo organizar proyectos locales sin perder contexto</a>', 'Cómo organizar proyectos locales sin perder contexto (en inglés)</a>')

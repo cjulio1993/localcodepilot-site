@@ -74,6 +74,9 @@ for language, column in [('en', 1), ('es', 2)]:
                             f'rel="canonical" href="https://localcodepilot.com.br/{language}/"')
     for asset in ['styles.css', 'experience.css', 'theme.js', 'navigation.js', 'analytics.js', 'icon.svg', 'logo.svg', 'windows.svg', 'macos.svg', 'linux.svg']:
         output = output.replace(f'"{asset}"', f'"../{asset}"')
+    # The demo video has its captions burned in: one file per language.
+    output = output.replace('"demo/demo-pt.mp4"', f'"demo/demo-{language}.mp4"')
+    output = output.replace('"demo/video-poster-pt.jpg"', f'"demo/video-poster-{language}.jpg"')
     # Hero screenshots live in /demo/, shared by the three languages.
     output = output.replace('"demo/', '"../demo/')
     output = output.replace(' aria-current="page"', '')

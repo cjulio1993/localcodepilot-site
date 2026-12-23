@@ -55,9 +55,9 @@
     "Notas de la versión"
   ],
   [
-    "Privacidade",
-    "Privacy",
-    "Privacidad"
+    "Preferências de análise",
+    "Analytics preferences",
+    "Preferencias de análisis"
   ],
   [
     "Preferências de privacidade",
@@ -165,9 +165,9 @@
     "Un sitio mejor, tú decides."
   ],
   [
-    "Usamos análise opcional para entender quais páginas ajudam mais a comunidade. Só ativamos após seu aceite. Você pode mudar de ideia em Privacidade, no rodapé.",
-    "We use optional analytics to learn which pages help the community most. They activate only with your consent. You can change your mind under Privacy in the footer.",
-    "Usamos análisis opcional para saber qué páginas ayudan más a la comunidad. Solo se activa con tu consentimiento. Puedes cambiar tu decisión en Privacidad, en el pie de página."
+    "Usamos análise opcional para entender quais páginas ajudam mais a comunidade. Só ativamos após seu aceite. Você pode mudar de ideia em Preferências de análise, no rodapé.",
+    "We use optional analytics to learn which pages help the community most. They activate only with your consent. You can change your mind under Analytics preferences in the footer.",
+    "Usamos análisis opcional para saber qué páginas ayudan más a la comunidad. Solo se activa con tu consentimiento. Puedes cambiar tu decisión en Preferencias de análisis, en el pie de página."
   ],
   [
     "Como o Google trata os dados ↗",
@@ -440,14 +440,14 @@
     "Captura de la versión 1.0.0-beta.1 con un proyecto de ejemplo. La interfaz de la aplicación está en portugués."
   ],
   [
-    "DO PARADO AO RODANDO",
-    "FROM STOPPED TO RUNNING",
-    "DE DETENIDO A EN EJECUCIÓN"
+    "CAPTURAS REAIS DA BETA",
+    "REAL BETA SCREENSHOTS",
+    "CAPTURAS REALES DE LA BETA"
   ],
   [
-    "Um clique em Iniciar, com você no controle",
-    "One click on Iniciar, with you in control",
-    "Un clic en Iniciar, contigo al mando"
+    "De Parado a Rodando, com você no controle",
+    "From Parado to Rodando, with you in control",
+    "De Parado a Rodando, contigo al mando"
   ],
   [
     "O mesmo projeto de exemplo, na beta publicada: o app mostra o que vai fazer, prepara o banco depois da sua confirmação e mostra cada etapa até o site responder.",
@@ -490,9 +490,9 @@
     "Página de painel-exemplo en Iniciando, con el paso Descargando PostgreSQL: 84% (54 de 65 MB)."
   ],
   [
-    "4. Iniciando: cada etapa aparece por escrito, até o projeto ficar Rodando, como na captura do topo.",
-    "4. Iniciando (starting): each step is shown in words until the project is Rodando (running), as in the screenshot at the top.",
-    "4. Iniciando: cada paso aparece por escrito hasta que el proyecto queda Rodando (en ejecución), como en la captura de arriba."
+    "4. Iniciando: cada etapa aparece por escrito. Em Rodando, use Abrir site e, se precisar, Ver logs, como na captura do topo.",
+    "4. Iniciando (starting): each step is shown in words. Once it is Rodando (running), use Abrir site (open site) and, if needed, Ver logs (view logs), as in the screenshot at the top.",
+    "4. Iniciando: cada paso aparece por escrito. En Rodando, usa Abrir site y, si hace falta, Ver logs, como en la captura de arriba."
   ],
   [
     "PROJETOS RECONHECIDOS",

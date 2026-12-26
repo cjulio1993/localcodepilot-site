@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://localcodepilot.com.br/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://localcodepilot.com.br/en/</loc>
@@ -14,19 +14,27 @@
   </url>
   <url>
     <loc>https://localcodepilot.com.br/novidades/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://localcodepilot.com.br/en/whats-new/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://localcodepilot.com.br/blog/localcodepilot-1-0-rc-3/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://localcodepilot.com.br/en/blog/localcodepilot-1-0-rc-3/</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://localcodepilot.com.br/blog/localcodepilot-1-0-rc-2/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://localcodepilot.com.br/en/blog/localcodepilot-1-0-rc-2/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://localcodepilot.com.br/blog/localcodepilot-1-0-rc-1/</loc>
@@ -70,11 +78,11 @@
   </url>
   <url>
     <loc>https://localcodepilot.com.br/docs/primeiros-passos/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://localcodepilot.com.br/en/docs/getting-started/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://localcodepilot.com.br/blog/porta-em-uso-windows/</loc>

@@ -19,7 +19,7 @@
 
 ## Guides
 
-- [Getting started on Windows](https://localcodepilot.com.br/en/docs/getting-started/): download, verify SHA-256, install, first project
+- [How to use LocalCodePilot on Windows](https://localcodepilot.com.br/en/docs/getting-started/): first use, install and verify, Docker Compose, project environments, databases, port in use, missing language, supported languages, updates
 - [Port 3000 already in use on Windows](https://localcodepilot.com.br/en/blog/port-already-in-use-windows/)
 - [Organize local projects without losing context](https://localcodepilot.com.br/en/blog/organize-local-projects/)
 

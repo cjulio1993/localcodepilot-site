@@ -104,3 +104,4 @@ h1 em{color:#9cabc1}
 .doc-page .news-date { margin: -6px 0 10px; color: #8fa3b8; font: 600 12px 'IBM Plex Mono',monospace; letter-spacing: .04em; }
 .doc-page .news-links { margin-top: 6px; }
 .doc-page .note h2 { margin-top: 0; }
+.doc-page .guide-lead{font-size:20px;color:#e6edf5;line-height:1.6;margin:28px 0 8px}.doc-page .guide-steps li{margin-bottom:10px}.doc-page .guide-shot{margin:28px 0}.doc-page .guide-shot img{display:block;width:100%;height:auto;border:1px solid #253043;border-radius:8px}.doc-page .guide-shot figcaption{color:#8fa3b8;font-size:14px;margin-top:10px}.doc-page .guide-toc{padding:20px 24px;margin:28px 0;background:#101722;border:1px solid #253043;border-radius:8px}.doc-page .guide-toc p{margin-bottom:8px}.doc-page .guide-toc li{margin-bottom:6px}.doc-page h2[id],.doc-page h3[id]{scroll-margin-top:24px}

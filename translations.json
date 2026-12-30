@@ -70,9 +70,9 @@
     "LocalCodePilot | Inicia proyectos locales y encuentra puertos y registros"
   ],
   [
-    "Primeiros passos no Windows",
-    "Getting started on Windows",
-    "Primeros pasos en Windows"
+    "Como usar no Windows",
+    "How to use it on Windows",
+    "Cómo usarlo en Windows"
   ],
   [
     "Porta 3000 em uso no Windows?",
@@ -210,9 +210,9 @@
     "¿Necesito tener el lenguaje instalado?"
   ],
   [
-    "Nem sempre. Quando falta a linguagem, o cartão do projeto mostra Preparar ambiente, que instala pelo winget depois da sua confirmação. A instalação foi validada com Clojure, Haskell e Zig; para as demais linguagens, ela ainda está em validação.",
-    "Not always. When the language is missing, the project card shows Prepare environment, which installs it with winget after you confirm. Installation was validated with Clojure, Haskell, and Zig; for the other languages it is still being validated.",
-    "No siempre. Cuando falta el lenguaje, la tarjeta del proyecto muestra Preparar entorno, que lo instala con winget después de tu confirmación. La instalación se validó con Clojure, Haskell y Zig; para los demás lenguajes aún está en validación."
+    "Nem sempre. Se faltar a linguagem, o cartão do projeto mostra Preparar ambiente no lugar de Iniciar: o app diz o que vai instalar e pede sua confirmação; depois, use Iniciar. Quando ainda não consegue instalá-la, como Kotlin e Racket, o cartão explica o que falta. Projetos em containers não precisam da linguagem instalada no computador.",
+    "Not always. If the language is missing, the project card shows Preparar ambiente (Prepare environment) instead of Iniciar (Start): the app says what it will install and asks for your confirmation; then use Iniciar. When it cannot install the language yet, as with Kotlin and Racket, the card explains what is missing. Projects in containers do not need the language installed on the computer.",
+    "No siempre. Si falta el lenguaje, la tarjeta del proyecto muestra Preparar ambiente en lugar de Iniciar: la aplicación indica qué va a instalar y pide tu confirmación; después, usa Iniciar. Cuando todavía no puede instalarlo, como Kotlin y Racket, la tarjeta explica qué falta. Los proyectos en contenedores no necesitan el lenguaje instalado en el equipo."
   ],
   [
     "Sim. O LocalCodePilot executa operações de Compose com Docker ou Podman depois de mostrar o comando e pedir confirmação, e protege um projeto de mexer nos containers de outro. O motor precisa estar instalado; se estiver parado, o app oferece ligá-lo, com confirmação.",
@@ -280,9 +280,9 @@
     "Inicia"
   ],
   [
-    "Clique em Iniciar. Na primeira vez, o app mostra a pasta e o comando antes de executar; se faltar algo, a ação muda para Instalar dependências ou Preparar ambiente.",
-    "Click Iniciar (Start). The first time, the app shows the folder and the command before running it; if something is missing, the action becomes Instalar dependências (Install dependencies) or Preparar ambiente (Prepare environment).",
-    "Haz clic en Iniciar. La primera vez, la app muestra la carpeta y el comando antes de ejecutarlo; si falta algo, la acción cambia a Instalar dependências (Instalar dependencias) o Preparar ambiente (Preparar entorno)."
+    "Clique em Iniciar. Na primeira vez, o app mostra a pasta e o comando antes de executar; se faltar algo, ele explica o preparo necessário e pede sua confirmação antes de continuar.",
+    "Click Iniciar (Start). The first time, the app shows the folder and the command before running it; if something is missing, it explains what needs to be set up and asks for your confirmation before going on.",
+    "Haz clic en Iniciar. La primera vez, la aplicación muestra la carpeta y el comando antes de ejecutarlo; si falta algo, explica la preparación necesaria y pide tu confirmación antes de continuar."
   ],
   [
     "Acompanhe",
@@ -548,6 +548,36 @@
     "C e C++",
     "C and C++",
     "C y C++"
+  ],
+  [
+    "Como usar",
+    "How to use",
+    "Cómo usar"
+  ],
+  [
+    "D, Nim e Ada",
+    "D, Nim and Ada",
+    "D, Nim y Ada"
+  ],
+  [
+    "Erlang e OCaml",
+    "Erlang and OCaml",
+    "Erlang y OCaml"
+  ],
+  [
+    "Racket e Common Lisp",
+    "Racket and Common Lisp",
+    "Racket y Common Lisp"
+  ],
+  [
+    "COBOL e Fortran",
+    "COBOL and Fortran",
+    "COBOL y Fortran"
+  ],
+  [
+    "Pascal e Assembly",
+    "Pascal and Assembly",
+    "Pascal y Assembly"
   ],
   [
     "Sites HTML",

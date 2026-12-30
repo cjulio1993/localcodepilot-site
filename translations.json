@@ -70,9 +70,9 @@
     "LocalCodePilot | Inicia proyectos locales y encuentra puertos y registros"
   ],
   [
-    "Primeiros passos no Windows",
-    "Getting started on Windows",
-    "Primeros pasos en Windows"
+    "Como usar no Windows",
+    "How to use it on Windows",
+    "Cómo usarlo en Windows"
   ],
   [
     "Porta 3000 em uso no Windows?",
@@ -548,6 +548,36 @@
     "C e C++",
     "C and C++",
     "C y C++"
+  ],
+  [
+    "Como usar",
+    "How to use",
+    "Cómo usar"
+  ],
+  [
+    "D, Nim e Ada",
+    "D, Nim and Ada",
+    "D, Nim y Ada"
+  ],
+  [
+    "Erlang e OCaml",
+    "Erlang and OCaml",
+    "Erlang y OCaml"
+  ],
+  [
+    "Racket e Common Lisp",
+    "Racket and Common Lisp",
+    "Racket y Common Lisp"
+  ],
+  [
+    "COBOL e Fortran",
+    "COBOL and Fortran",
+    "COBOL y Fortran"
+  ],
+  [
+    "Pascal e Assembly",
+    "Pascal and Assembly",
+    "Pascal y Assembly"
   ],
   [
     "Sites HTML",

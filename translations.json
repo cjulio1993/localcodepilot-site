@@ -210,9 +210,9 @@
     "¿Necesito tener el lenguaje instalado?"
   ],
   [
-    "Nem sempre. Quando falta a linguagem, o cartão do projeto mostra Preparar ambiente, que instala pelo winget depois da sua confirmação. A instalação foi validada com Clojure, Haskell e Zig; para as demais linguagens, ela ainda está em validação.",
-    "Not always. When the language is missing, the project card shows Prepare environment, which installs it with winget after you confirm. Installation was validated with Clojure, Haskell, and Zig; for the other languages it is still being validated.",
-    "No siempre. Cuando falta el lenguaje, la tarjeta del proyecto muestra Preparar entorno, que lo instala con winget después de tu confirmación. La instalación se validó con Clojure, Haskell y Zig; para los demás lenguajes aún está en validación."
+    "Nem sempre. Quando falta a linguagem, o cartão do projeto mostra Preparar ambiente: o app diz o que vai instalar e pede sua confirmação. Algumas linguagens, como Kotlin e Racket, ainda precisam ser instaladas por você, e o cartão avisa. Projetos que rodam em containers não precisam da linguagem no computador.",
+    "Not always. When the language is missing, the project card shows Preparar ambiente (Prepare environment): the app says what it will install and asks for your confirmation. Some languages, such as Kotlin and Racket, still need to be installed by you, and the card says so. Projects that run in containers do not need the language on the computer.",
+    "No siempre. Cuando falta el lenguaje, la tarjeta del proyecto muestra Preparar ambiente: la aplicación indica qué va a instalar y pide tu confirmación. Algunos lenguajes, como Kotlin y Racket, todavía debes instalarlos tú, y la tarjeta lo indica. Los proyectos que se ejecutan en contenedores no necesitan el lenguaje en el equipo."
   ],
   [
     "Sim. O LocalCodePilot executa operações de Compose com Docker ou Podman depois de mostrar o comando e pedir confirmação, e protege um projeto de mexer nos containers de outro. O motor precisa estar instalado; se estiver parado, o app oferece ligá-lo, com confirmação.",
@@ -280,9 +280,9 @@
     "Inicia"
   ],
   [
-    "Clique em Iniciar. Na primeira vez, o app mostra a pasta e o comando antes de executar; se faltar algo, a ação muda para Instalar dependências ou Preparar ambiente.",
-    "Click Iniciar (Start). The first time, the app shows the folder and the command before running it; if something is missing, the action becomes Instalar dependências (Install dependencies) or Preparar ambiente (Prepare environment).",
-    "Haz clic en Iniciar. La primera vez, la app muestra la carpeta y el comando antes de ejecutarlo; si falta algo, la acción cambia a Instalar dependências (Instalar dependencias) o Preparar ambiente (Preparar entorno)."
+    "Clique em Iniciar. Na primeira vez, o app mostra a pasta e o comando antes de executar; se faltar algo, ele explica o preparo necessário e pede sua confirmação antes de continuar.",
+    "Click Iniciar (Start). The first time, the app shows the folder and the command before running it; if something is missing, it explains what needs to be set up and asks for your confirmation before going on.",
+    "Haz clic en Iniciar. La primera vez, la aplicación muestra la carpeta y el comando antes de ejecutarlo; si falta algo, explica la preparación necesaria y pide tu confirmación antes de continuar."
   ],
   [
     "Acompanhe",

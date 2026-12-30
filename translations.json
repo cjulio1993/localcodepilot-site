@@ -210,9 +210,9 @@
     "¿Necesito tener el lenguaje instalado?"
   ],
   [
-    "Nem sempre. Quando falta a linguagem, o cartão do projeto mostra Preparar ambiente: o app diz o que vai instalar e pede sua confirmação. Algumas linguagens, como Kotlin e Racket, ainda precisam ser instaladas por você, e o cartão avisa. Projetos que rodam em containers não precisam da linguagem no computador.",
-    "Not always. When the language is missing, the project card shows Preparar ambiente (Prepare environment): the app says what it will install and asks for your confirmation. Some languages, such as Kotlin and Racket, still need to be installed by you, and the card says so. Projects that run in containers do not need the language on the computer.",
-    "No siempre. Cuando falta el lenguaje, la tarjeta del proyecto muestra Preparar ambiente: la aplicación indica qué va a instalar y pide tu confirmación. Algunos lenguajes, como Kotlin y Racket, todavía debes instalarlos tú, y la tarjeta lo indica. Los proyectos que se ejecutan en contenedores no necesitan el lenguaje en el equipo."
+    "Nem sempre. Se faltar a linguagem, o cartão do projeto mostra Preparar ambiente no lugar de Iniciar: o app diz o que vai instalar e pede sua confirmação; depois, use Iniciar. Quando ainda não consegue instalá-la, como Kotlin e Racket, o cartão explica o que falta. Projetos em containers não precisam da linguagem instalada no computador.",
+    "Not always. If the language is missing, the project card shows Preparar ambiente (Prepare environment) instead of Iniciar (Start): the app says what it will install and asks for your confirmation; then use Iniciar. When it cannot install the language yet, as with Kotlin and Racket, the card explains what is missing. Projects in containers do not need the language installed on the computer.",
+    "No siempre. Si falta el lenguaje, la tarjeta del proyecto muestra Preparar ambiente en lugar de Iniciar: la aplicación indica qué va a instalar y pide tu confirmación; después, usa Iniciar. Cuando todavía no puede instalarlo, como Kotlin y Racket, la tarjeta explica qué falta. Los proyectos en contenedores no necesitan el lenguaje instalado en el equipo."
   ],
   [
     "Sim. O LocalCodePilot executa operações de Compose com Docker ou Podman depois de mostrar o comando e pedir confirmação, e protege um projeto de mexer nos containers de outro. O motor precisa estar instalado; se estiver parado, o app oferece ligá-lo, com confirmação.",
